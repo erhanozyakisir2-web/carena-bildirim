@@ -1,0 +1,51 @@
+// Carena Yönetim · telefon bildirimleri. GitHub Actions 30 dakikada bir çalıştırır.
+import admin from 'firebase-admin';
+const sa=JSON.parse(process.env.FIREBASE_SA||'{}'),UID=(process.env.FIREBASE_UID||'').trim();
+if(!sa.project_id||!UID){console.error('FIREBASE_SA veya FIREBASE_UID eksik');process.exit(1)}
+admin.initializeApp({credential:admin.credential.cert(sa),databaseURL:'https://gider-takip-1993e-default-rtdb.europe-west1.firebasedatabase.app'});
+const db=admin.database(),U=db.ref('users/'+UID);
+const pad=n=>String(n).padStart(2,'0'),now=new Date(),ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const T=ymd(now),TM=ymd(new Date(now.getTime()+864e5)),HM=pad(now.getHours())+':'+pad(now.getMinutes()),H=now.getHours();
+const arr=v=>Array.isArray(v)?v.filter(Boolean):(v?Object.values(v).filter(Boolean):[]);
+const TL=n=>new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY',maximumFractionDigits:0}).format(+n||0);
+const fd=s=>s?s.slice(8,10)+'.'+s.slice(5,7):'';
+const [tokS,sentS,gS,txS,bS,fS,tmS,qS]=await Promise.all(['push/tokens','push/sent','gorevler','tx','borc/debts','ofis/flags','ofis/team','teklif/quotes'].map(p=>U.child(p).get()));
+const tokens=Object.entries(tokS.val()||{}).map(([k,v])=>({k,t:v&&v.token})).filter(x=>x.t);
+if(!tokens.length){console.log('Kayıtlı cihaz yok');process.exit(0)}
+const sent=sentS.val()||{},out=[];
+const add=(key,title,body,link='v2.html#ofis')=>{key=key.replace(/[.#$\[\]\/]/g,'_');if(!sent[key])out.push({key,title,body,link})};
+// 1) Sabah özeti (08:00 sonrası ilk çalışmada, günde bir)
+const gv=arr(gS.val()).filter(g=>!g.done),od=gv.filter(g=>g.dueDate&&g.dueDate<T),td=gv.filter(g=>g.dueDate===T);
+if(H>=8&&(od.length||td.length))add('ozet-'+T,'Defne · Günün işleri',[td.length?`Bugün ${td.length} görev`:'',od.length?`${od.length} geciken görev`:''].filter(Boolean).join(' · ')+(td[0]?` — ${td[0].baslik}`:''),'v2.html#gorevler');
+// 2) Saatli görev hatırlatmaları
+for(const g of td)if(g.hatirlatma&&g.hatirlatma<=HM)add('gh-'+g.id+'-'+T,'Hatırlatma',g.baslik+' · '+g.hatirlatma,'v2.html#gorevler');
+// 3) Ödenmemiş giderler: bugün ve yarın son gün
+const tx=Object.entries(txS.val()||{}).filter(([k,x])=>k!=='cfg'&&x&&x.id).map(([,x])=>x);
+for(const x of tx){if(x.type!=='gider'||x.paid||!x.due)continue;
+  if(x.due===T)add('od-'+x.id+'-'+T,'Murat · Bugün son ödeme günü',`${x.name||x.cat||'Ödeme'} · ${TL(x.amount)}`,'v2.html#finans');
+  else if(x.due===TM&&H>=9)add('ot-'+x.id,'Murat · Yarın son ödeme günü',`${x.name||x.cat||'Ödeme'} · ${TL(x.amount)}`,'v2.html#finans')}
+// 4) Alacak vadeleri (bugün)
+for(const x of tx){if(!x.sale||!x.due||x.due!==T)continue;const k=(+x.amount||0)-(+x.col||0);if(k>0.004)add('al-'+x.id+'-'+T,'Zeynep · Bugün tahsilat günü',`${x.cust||x.name||'Müşteri'} · ${TL(k)}`,'v2.html#finans')}
+// 5) Borç vadeleri: bugün ve yarın
+for(const d of arr(bS.val())){const paid=arr(d.pay).reduce((a,p)=>a+(+p.amount||0),0),rest=(+d.total||0)-paid;if(rest<=0.004||!d.due)continue;
+  if(d.due===T)add('bd-'+d.id+'-'+T,'Murat · Borç vadesi bugün',`${d.creditor||d.name||'Borç'} · ${new Intl.NumberFormat('tr-TR',{maximumFractionDigits:0}).format(rest)} ${d.cur||'TRY'}`,'v2.html#borclar');
+  else if(d.due===TM&&H>=9)add('bt-'+d.id,'Murat · Borç vadesi yarın',`${d.creditor||d.name||'Borç'} · ${new Intl.NumberFormat('tr-TR',{maximumFractionDigits:0}).format(rest)} ${d.cur||'TRY'}`,'v2.html#borclar')}
+// 6) Murat'ın yeni kayıt uyarıları
+for(const [id,f] of Object.entries(fS.val()||{}))if(f&&!f.seen&&f.flag&&(f.at||0)>Date.now()-3*864e5)add('fl-'+id,'Murat · Kayıtta dikkat',f.flag);
+// 7) Ekipten gelen yeni mesajlar (son 2 saat)
+const NAMES={asistan:'Defne',muhasebe:'Murat',ik:'Elif',bt:'Burak',hukuk:'Selin',operasyon:'Hakan',satis:'Zeynep',kerem:'Kerem',arge:'Can'};
+for(const [id,m] of Object.entries(tmS.val()||{}))if(m&&m.from&&m.from!=='erhan'&&(m.at||0)>Date.now()-2*36e5&&!(m.actions||[]).some(a=>a&&a.warn&&/Sırada/.test(a.label||'')))add('tm-'+id,(NAMES[m.from]||'Ekip')+' cevap verdi',String(m.text||'').replace(/\*\*/g,'').slice(0,140));
+// 8) Süresi dolmak üzere olan bekleyen teklifler (geçerlilik bugün)
+for(const q of arr(qS.val()))if((!q.status||q.status==='pending')&&q.valid===T)add('tq-'+q.id,'Zeynep · Teklif süresi bugün doluyor',`${q.name||'Müşteri'} ${q.no?'· '+q.no:''}`,'v2.html#teklifler');
+
+const list=out.slice(0,8);let bad=new Set(),okN=0;
+for(const n of list){
+  const r=await admin.messaging().sendEachForMulticast({tokens:tokens.map(x=>x.t),data:{title:n.title,body:n.body,link:n.link,tag:n.key},webpush:{headers:{Urgency:'high',TTL:'86400'}}});
+  r.responses.forEach((x,i)=>{if(x.success)okN++;else if(/registration-token-not-registered|invalid-registration-token|invalid-argument/.test(x.error?.code||''))bad.add(tokens[i].k)});
+  await U.child('push/sent/'+n.key).set(Date.now());
+}
+for(const k of bad)await U.child('push/tokens/'+k).remove();
+// 30 günden eski gönderim kayıtlarını temizle
+const old=Object.entries(sent).filter(([,t])=>t<Date.now()-30*864e5).slice(0,200);for(const [k] of old)await U.child('push/sent/'+k).remove();
+console.log(`Bildirim: ${list.length} adet, ${okN} teslim, ${bad.size} geçersiz cihaz silindi`);
+process.exit(0);
