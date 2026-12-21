@@ -1,0 +1,11 @@
+{"v":1,"items":[{
+"id":"mxxxqe3haa5cj",
+"dept":"asistan",
+"replies":[
+{"dept":"asistan","text":"Erhan Bey, **tahsilat henüz işlenmedi.** AUTO ISA carisinin açık bakiyesi elimdeki verilerde yok, rakam uyduramam. Konuyu Murat'a ilettim ve bugün için yüksek öncelikli görev açtım. Cari ekranındaki açık tutarı yazarsanız Murat devam eder."},
+{"dept":"muhasebe","text":"Erhan Bey, buradan cari hesabı göremiyorum ve cari tahsilatı kapatamıyorum. Cari programında AUTO ISA'nın tüm bakiyesini bugünkü tarihle (22.12) havale tahsilatı olarak girmek gerekiyor. Gelir/gider kaydı da isterseniz tutarı ve şirketi yazın. Satış zaten gelir yazıldıysa ikinci kez eklemeyelim."}
+],
+"report":null,
+"actions":[{"type":"task","title":"AUTO ISA carisinin açık bakiyesinin tamamını havale tahsilatı olarak işle (tarih: 22.12.2026)","due":"2026-12-22","company":"Carena Group","priority":"yüksek","owner":"muhasebe"}],
+"ideas":[]
+}]}
