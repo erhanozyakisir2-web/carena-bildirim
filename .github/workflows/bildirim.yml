@@ -1,0 +1,20 @@
+name: Carena bildirimleri
+on:
+  schedule:
+    - cron: '*/30 4-19 * * *'   # İstanbul saatiyle 07:00–22:30 arası, 30 dakikada bir
+  workflow_dispatch: {}
+concurrency: {group: bildirim, cancel-in-progress: false}
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: npm install --no-audit --no-fund
+      - run: node bildirim.mjs
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID }}
+          TZ: Europe/Istanbul
