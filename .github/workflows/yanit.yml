@@ -1,0 +1,26 @@
+name: Claude yanitlarini isle
+on:
+  push:
+    paths: ['yanitlar/**']
+  workflow_dispatch: {}
+concurrency: {group: yanit, cancel-in-progress: false}
+jobs:
+  isle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: npm install --no-audit --no-fund
+      - name: Yanıtları Firebase'e yaz
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID }}
+          TZ: Europe/Istanbul
+        run: |
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then FILES=$(git ls-files 'yanitlar/*.json'); else FILES=$(git diff --name-only --diff-filter=AM "$BEFORE" "${{ github.sha }}" -- yanitlar/); fi
+          echo "Dosyalar: $FILES"
+          node yanit.mjs $FILES
