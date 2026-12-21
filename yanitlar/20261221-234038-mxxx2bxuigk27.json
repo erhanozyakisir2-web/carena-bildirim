@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "mxxx2bxuigk27",
+   "dept": "arge",
+   "replies": [
+    {
+     "dept": "arge",
+     "text": "Erhan Bey, kısa araştırmayı yaptım. Önerim su bazlı PDMS emülsiyonu: Dow lastik bakımında %15–25 silikon aktif öneriyor. Saten (~%15) ve parlak (~%21) iki deneme reçetesi hazırladım; oranlar henüz laboratuvarda doğrulanmadı. Avrupa satışı için D4/D5/D6'nın %0,1'in altında olduğuna dair tedarikçi beyanı şart. İlk adım: iki tedarikçiden numune ve teknik föy istemek. Detaylar raporda."
+    }
+   ],
+   "report": {
+    "title": "Lastik parlatıcı: kısa formül araştırması",
+    "body": "## Kısa sonuç\nSu bazlı **PDMS (silikon) emülsiyonu** ile başlamayı öneriyorum. Dow'un kılavuzu lastik bakım ürünleri için **%15–25 silikon aktif madde** öneriyor.\n\n## Deneme reçeteleri (ağırlıkça)\nAşağıdaki oranlar benim başlangıç önerimdir; laboratuvarda doğrulanmadı. PDMS emülsiyonunun yaklaşık %60 aktif olduğu varsayıldı.\n\n- **A – Saten:** PDMS emülsiyonu (1.000 cSt) %25 (yaklaşık %15 aktif)\n- **B – Parlak:** PDMS emülsiyonu %35 (yaklaşık %21 aktif); 1.000 ve 10.000 cSt karışımı\n- **Ortak:** silikon polieter ıslatıcı %0,5–1; kıvam verici %0,2–0,5; koruyucu (tedarikçi dozunda); saf su ile %100\n- Karıştırma: su ve kıvam verici, ardından ıslatıcı, emülsiyon, koruyucu; düşük kesme hızında.\n\n## Testler\n- 60° parlaklık ölçümü (uygulama sonrası ve yıkama sonrası)\n- Sıçrama (sling) testi\n- Kauçukta kahverengileşme/uyum\n- 45 °C bekletme ve donma-çözülme stabilitesi\n\n## Mevzuat\n- AB'de **D4, D5, D6** siloksanlar için karışımlarda **%0,1** sınırı 6 Haziran 2026'dan itibaren geçerli. Avrupa satışı için tedarikçiden yazılı beyan alınmalı; oto bakım ürünlerine uygulanışı ve istisnalar EUR-Lex metninden Selin ile teyit edilmeli.\n- **Nonilfenol etoksilatlı** yüzey aktiflerden kaçınalım.\n- Türkiye tarafında güvenlik bilgi formu KKDİK'e göre hazırlanmalı. Etiket ve ürün kapsamıyla ilgili güncel durumu bu araştırmada doğrulayamadım.\n\n## Açık noktalar\n- Dow kılavuzunun tam metnini açamadım (www.dow.com bu oturumun ağ izinlerinde yok); oran bilgisi arama özetinden. Tam reçete tabloları için tedarikçiden kılavuz ve TDS istenmeli.\n- Hammadde fiyatı ve maliyet henüz hesaplanmadı.\n\n## İlk adım\n2 tedarikçiden PDMS emülsiyonu numunesi, TDS ve D4/D5/D6 beyanı isteyelim; A ve B'yi 1'er litre deneyelim.",
+    "sources": [
+     {
+      "url": "https://www.dow.com/documents/26/26-1/26-1655-01-solutions-automotive-appearance-applications.pdf",
+      "title": "Dow – Automotive appearance formulation guide (arama özeti üzerinden)"
+     },
+     {
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1328/oj/eng",
+      "title": "Commission Regulation (EU) 2024/1328 (D4, D5, D6)"
+     },
+     {
+      "url": "https://www.traceone.com/resources/plm-compliance-blog/eu-restriction-70-of-annex-xvii-of-reach-has-been-updated",
+      "title": "REACH Annex XVII madde 70 güncellemesi"
+     },
+     {
+      "url": "https://www.carcaretruth.com/chemicals/dimethyl-siloxane",
+      "title": "CarCareTruth – PDMS oto bakım ürünlerinde"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
