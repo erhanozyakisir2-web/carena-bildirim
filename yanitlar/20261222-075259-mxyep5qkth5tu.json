@@ -1,0 +1,8 @@
+{"v":1,"items":[{
+"id":"mxyep5qkth5tu",
+"dept":"asistan",
+"replies":[{"dept":"asistan","text":"Erhan Bey, Auto Pjes Shemi için **82.697,43 TL tahsilatı onayınıza sundum** (22.12.2026). Bu tutar bakiyenin tamamı ve hepsi vadesi geçmiş. Henüz kayda geçmedi; uygulamada onaylayınca cari 0 TL olmalı. Paranın tamamı gelmediyse onaylamayın, gelen tutarı yazın, ona göre düzelteyim."}],
+"report":null,
+"actions":[{"type":"tahsilat","cust":"Auto Pjes Shemi","amount":82697.43,"date":"2026-12-22","note":"Auto Pjes Shemi cari bakiyesinin tamamının tahsilatı (Erhan Bey talimatı)"}],
+"ideas":[]
+}]}
