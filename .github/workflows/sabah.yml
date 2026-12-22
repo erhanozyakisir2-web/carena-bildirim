@@ -1,0 +1,23 @@
+name: Sabah turu
+on:
+  schedule:
+    - cron: '5 5 * * 1-5'
+  workflow_dispatch: {}
+concurrency: {group: sabah, cancel-in-progress: false}
+jobs:
+  tur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: npm install --no-audit --no-fund
+      - name: Departmanlara günün işlerini ver
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID }}
+          ROUTINE_URL: ${{ secrets.ROUTINE_URL }}
+          ROUTINE_TOKEN: ${{ secrets.ROUTINE_TOKEN }}
+          TZ: Europe/Istanbul
+        run: node sabah.mjs
