@@ -1,0 +1,11 @@
+{"v":1,"items":[{
+  "id":"mxxxszen1z4ou",
+  "dept":"asistan",
+  "replies":[
+    {"dept":"asistan","text":"Erhan Bey, Murat'a ilettim ama **tahsilat henüz işlenmedi.** AUTO ISA'nın satış kayıtları bize gelmiyor, buradan satışa tahsilat da ekleyemiyoruz. Daha önce \"tutarı yazarsanız Murat devam eder\" demiştim, düzeltiyorum: tutarı yazsanız da bu işlemi ofisten yapamayız. AUTO ISA göreviniz bugün için yüksek öncelikle açık duruyor."},
+    {"dept":"muhasebe","text":"Erhan Bey, bunu Satışlar ekranından sizin (veya yetkili birinin) girmesi gerekiyor:\n\n- AUTO ISA'nın açık satışlarını bulun\n- Her birine **kalan tutarın tamamını** tahsilat olarak ekleyin\n- Ödeme şekli **havale**, tarih **22.12.2026**\n- Sonunda açık bakiyenin 0 olduğunu kontrol edin\n\nAyrıca elle gelir kaydı açmayın; satış zaten gelirde görünüyorsa mükerrer olur."}
+  ],
+  "report":null,
+  "actions":[],
+  "ideas":[]
+}]}
