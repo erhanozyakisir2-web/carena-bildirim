@@ -7,6 +7,7 @@ const U=admin.database().ref('users/'+UID),O=U.child('ofis');
 const files=process.argv.slice(2).filter(f=>/^yanitlar\/.+\.json$/.test(f)&&fs.existsSync(f));
 if(!files.length){console.log('İşlenecek yanıt yok');process.exit(0)}
 const NAMES={asistan:'Defne',satis:'Zeynep',b2b:'Emre',eticaret:'Ece',sosyal:'Kerem',kerem:'Kerem',katalog:'Ozan',arge:'Can',ihracat:'Deniz',lojistik:'Serkan',muhasebe:'Murat',ik:'Elif',bt:'Burak',hukuk:'Selin',operasyon:'Hakan',toplanti:'Toplantı'};
+try{const no=(await O.child('config/company/names').get()).val()||{};for(const k in no)if(NAMES[k]&&no[k])NAMES[k]=String(no[k]).slice(0,24)}catch(e){}
 const pad=n=>String(n).padStart(2,'0'),now=new Date(),T=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
 const isDate=v=>/^\d{4}-\d{2}-\d{2}$/.test(v||''),key=()=>O.push().key,S=(v,n=4000)=>String(v??'').slice(0,n);
 const arr=v=>Array.isArray(v)?v.filter(Boolean):(v?Object.values(v).filter(Boolean):[]);
@@ -23,6 +24,7 @@ async function act(a,dept){
   if(a.type==='prod'&&a.product){await O.child('prod/'+key()).set({product:S(a.product,120),qty:+a.qty||0,unit:S(a.unit||'adet',10),kind:S(a.kind||'Enacore stok üretimi',40),customer:S(a.customer,120),due:isDate(a.due)?a.due:'',status:'Planlandı',at:Date.now()});return {label:'İş emri açıldı: '+a.product}}
   if(a.type==='bt'&&a.title){await O.child('bt/'+key()).set({title:S(a.title,200),sys:S(a.sys||'Diğer',40),priority:['yüksek','normal','düşük'].includes(a.priority)?a.priority:'normal',note:'',status:'Açık',at:Date.now()});return {label:'BT talebi açıldı: '+a.title}}
   if(a.type==='idea'&&a.title){await O.child('ideas/'+key()).set({title:S(a.title,140),summary:S(a.summary,1000),company:S(a.company||'Carena Group',40),status:'Yeni',by:'Can',at:Date.now()});return {label:'Fikir panoya asıldı: '+a.title}}
+  if(a.type==='mail'&&(a.subject||a.body)){await O.child('mails/'+key()).set({dept:NAMES[a.dept]?a.dept:dept,to:S(a.to,500),subject:S(a.subject,200),body:S(a.body,20000),status:'taslak',at:Date.now(),by:'claude'});return {label:'Mail taslağı hazır · onayını bekliyor (Yönetim → Mail Onayı)',warn:true}}
   return null}
 const notes=[];
 for(const f of files){

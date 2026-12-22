@@ -34,6 +34,7 @@ for(const d of arr(bS.val())){const paid=arr(d.pay).reduce((a,p)=>a+(+p.amount||
 for(const [id,f] of Object.entries(fS.val()||{}))if(f&&!f.seen&&f.flag&&(f.at||0)>Date.now()-3*864e5)add('fl-'+id,'Murat · Kayıtta dikkat',f.flag);
 // 7) Ekipten gelen yeni mesajlar (son 2 saat)
 const NAMES={asistan:'Defne',satis:'Zeynep',b2b:'Emre',eticaret:'Ece',sosyal:'Kerem',kerem:'Kerem',katalog:'Ozan',arge:'Can',ihracat:'Deniz',lojistik:'Serkan',muhasebe:'Murat',ik:'Elif',bt:'Burak',hukuk:'Selin',operasyon:'Hakan'};
+try{const no=(await U.child('ofis/config/company/names').get()).val()||{};for(const k in no)if(NAMES[k]&&no[k])NAMES[k]=String(no[k]).slice(0,24)}catch(e){}
 for(const [id,m] of Object.entries(tmS.val()||{}))if(m&&m.from&&m.from!=='erhan'&&(m.at||0)>Date.now()-2*36e5&&!(m.actions||[]).some(a=>a&&a.warn&&/Sırada/.test(a.label||'')))add('tm-'+id,(NAMES[m.from]||'Ekip')+' cevap verdi',String(m.text||'').replace(/\*\*/g,'').slice(0,140));
 // 8) Süresi dolmak üzere olan bekleyen teklifler (geçerlilik bugün)
 for(const q of arr(qS.val()))if((!q.status||q.status==='pending')&&q.valid===T)add('tq-'+q.id,'Zeynep · Teklif süresi bugün doluyor',`${q.name||'Müşteri'} ${q.no?'· '+q.no:''}`,'v2.html#teklifler');
