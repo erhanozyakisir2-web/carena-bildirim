@@ -24,6 +24,15 @@ async function act(a,dept){
   if(a.type==='prod'&&a.product){await O.child('prod/'+key()).set({product:S(a.product,120),qty:+a.qty||0,unit:S(a.unit||'adet',10),kind:S(a.kind||'Enacore stok üretimi',40),customer:S(a.customer,120),due:isDate(a.due)?a.due:'',status:'Planlandı',at:Date.now()});return {label:'İş emri açıldı: '+a.product}}
   if(a.type==='bt'&&a.title){await O.child('bt/'+key()).set({title:S(a.title,200),sys:S(a.sys||'Diğer',40),priority:['yüksek','normal','düşük'].includes(a.priority)?a.priority:'normal',note:'',status:'Açık',at:Date.now()});return {label:'BT talebi açıldı: '+a.title}}
   if(a.type==='idea'&&a.title){await O.child('ideas/'+key()).set({title:S(a.title,140),summary:S(a.summary,1000),company:S(a.company||'Carena Group',40),status:'Yeni',by:'Can',at:Date.now()});return {label:'Fikir panoya asıldı: '+a.title}}
+  if(a.type==='tahsilat'&&+a.amount>0&&a.cust){
+    if(a.cur&&!['TRY','TL','₺'].includes(String(a.cur).toUpperCase()))return {label:'Döviz tahsilatı eklenmedi; Finans modülünden kur ile girin',warn:true};
+    const txv=(await U.child('tx').get()).val()||{};const names=[...new Set(Object.entries(txv).filter(([k,v])=>k!=='cfg'&&v&&v.cust).map(([,v])=>String(v.cust)))];
+    const q=norm(a.cust);let m=names.filter(n=>norm(n)===q);if(!m.length)m=names.filter(n=>norm(n).includes(q)||q.includes(norm(n)));
+    if(m.length!==1)return {label:m.length?'Birden çok cari eşleşti ('+m.slice(0,3).join(', ')+'); tahsilat eklenmedi':'Cari bulunamadı: '+S(a.cust,60)+'; tahsilat eklenmedi',warn:true};
+    const id='cp-'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+    await U.child('tx/'+id).set({id,type:'tahsilat',cust:m[0],cat:'Tahsilat',name:'Cari tahsilat',date:isDate(a.date)?a.date:T,amount:Math.round(+a.amount*100)/100,note:S(a.note||'Carena Ofis · Murat',300),paid:true,receipts:[]});
+    await O.child('checked/'+id).set(1);
+    return {label:`Tahsilat işlendi: ${m[0]} · ${TL(a.amount)} · ${(isDate(a.date)?a.date:T).split('-').reverse().join('.')}`}}
   if(a.type==='mail'&&(a.subject||a.body)){await O.child('mails/'+key()).set({dept:NAMES[a.dept]?a.dept:dept,to:S(a.to,500),subject:S(a.subject,200),body:S(a.body,20000),status:'taslak',at:Date.now(),by:'claude'});return {label:'Mail taslağı hazır · onayını bekliyor (Yönetim → Mail Onayı)',warn:true}}
   return null}
 const notes=[];
