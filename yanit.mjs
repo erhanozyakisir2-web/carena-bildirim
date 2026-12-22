@@ -35,6 +35,22 @@ async function act(a,dept){
     return {label:`Tahsilat işlendi: ${m[0]} · ${TL(a.amount)} · ${(isDate(a.date)?a.date:T).split('-').reverse().join('.')}`}}
   if(a.type==='mail'&&(a.subject||a.body)){await O.child('mails/'+key()).set({dept:NAMES[a.dept]?a.dept:dept,to:S(a.to,500),subject:S(a.subject,200),body:S(a.body,20000),status:'taslak',at:Date.now(),by:'claude'});return {label:'Mail taslağı hazır · onayını bekliyor (Yönetim → Mail Onayı)',warn:true}}
   return null}
+// Onay gerektiren işlemler: Erhan Bey uygulamada onaylayınca yapılır
+const NEEDS=['fin','tahsilat','odeme','borc_odeme','gorev_tamam','teklif_durum','kayit'];
+const TR=d=>isDate(d)?d.split('-').reverse().join('.'):'';
+function describe(a){switch(a.type){
+  case 'fin':return `${a.kind==='gelir'?'Gelir':'Gider'} kaydı: ${S(a.cat||a.desc||'Kayıt',60)} · ${TL(a.amount)}${a.cur&&a.cur!=='TRY'?' '+a.cur:''} · ${TR(a.date)||'bugün'}`;
+  case 'tahsilat':return `Tahsilat: ${S(a.cust,60)} · ${TL(a.amount)} · ${TR(a.date)||'bugün'}`;
+  case 'odeme':return `Ödendi işaretle: ${S(a.name,60)}${+a.amount>0?' · '+TL(a.amount):''}`;
+  case 'borc_odeme':return `Borç ödemesi: ${S(a.name,60)} · ${TL(a.amount)} · ${TR(a.date)||'bugün'}`;
+  case 'gorev_tamam':return `Görevi tamamla: ${S(a.title,80)}`;
+  case 'teklif_durum':return `Teklif durumu: ${S(a.quote,60)} → ${({accepted:'Kabul edildi',rejected:'Reddedildi',pending:'Beklemede'})[a.status]||a.status}`;
+  case 'kayit':return `Yeni kayıt (${S(a.list,30)}): ${S(a.fields&&a.fields.name,60)}`;
+  default:return S(a.type,40)}}
+const ok=a=>{switch(a.type){case 'fin':case 'tahsilat':case 'borc_odeme':return +a.amount>0;case 'odeme':return !!a.name;case 'gorev_tamam':return !!a.title;case 'teklif_durum':return !!a.quote&&['accepted','rejected','pending'].includes(a.status);case 'kayit':return !!(a.list&&a.fields&&a.fields.name);default:return false}};
+async function propose(a,dept,qid){if(!ok(a))return {label:'Eksik bilgi; işlem önerilmedi: '+S(a.type,30),warn:true};
+  const text=describe(a);await O.child('approvals/'+key()).set({dept,a,text,status:'bekliyor',at:Date.now(),q:qid||''});
+  return {label:'Onayınızı bekliyor · '+text,warn:true,ap:true}}
 const notes=[];
 for(const f of files){
   let data;try{data=JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){console.error('Geçersiz JSON',f);continue}
@@ -42,7 +58,7 @@ for(const f of files){
     const qs=await O.child('queue/'+it.id).get(),q=qs.val()||{};
     if(q.status==='tamamlandı'){console.log('Zaten işlenmiş',it.id);continue}
     const dept=q.dept||it.dept||'asistan',origin=q.origin||it.origin||'tool';
-    const labels=[];for(const a of arr(it.actions).slice(0,8)){try{const r=await act(a,dept);if(r)labels.push(r)}catch(e){}}
+    const labels=[];for(const a of arr(it.actions).slice(0,10)){try{const r=a&&NEEDS.includes(a.type)?await propose(a,dept,it.id):await act(a,dept);if(r)labels.push(r)}catch(e){}}
     for(const i of arr(it.ideas).slice(0,6)){await O.child('ideas/'+key()).set({title:S(i.title,140),summary:S(i.summary,1000),company:S(i.company||'Carena Group',40),impact:S(i.impact,10),firstStep:S(i.firstStep,300),status:'Yeni',by:'Can',at:Date.now()})}
     if(arr(it.ideas).length)labels.push({label:arr(it.ideas).length+' fikir panoya asıldı'});
     let rep=it.report&&typeof it.report==='object'&&(it.report.body||it.report.svg)?it.report:null;
@@ -60,7 +76,7 @@ for(const f of files){
       const i=msgs.map(m=>!!m.pending).lastIndexOf(true);if(i>=0)msgs[i]={r:'a',t};else msgs.push({r:'a',t});await cr.set({msgs:msgs.slice(-40),at:Date.now()})}
     await O.child('queue/'+it.id).update({status:'tamamlandı',doneAt:Date.now()});
     await O.child('log/'+key()).set({dept,text:(rep?'"'+S(rep.title,80)+'" hazırladı':'Claude ile cevap verdi')+(labels.length?' · '+labels.length+' iş kaydetti':''),at:Date.now()});
-    notes.push({title:(NAMES[dept]||'Ekip')+(rep?' · Hazır: '+S(rep.title,60):' cevap verdi'),body:S((replies[0]&&replies[0].text)||(rep&&rep.body)||'',140).replace(/[#*]/g,''),link:'v2.html#ofis'});
+    notes.push({title:(NAMES[dept]||'Ekip')+(labels.some(l=>l.ap)?' · onayınızı bekliyor':rep?' · Hazır: '+S(rep.title,60):' cevap verdi'),body:S((replies[0]&&replies[0].text)||(rep&&rep.body)||'',140).replace(/[#*]/g,''),link:'v2.html#ofis'});
   }
 }
 // Telefona bildirim
