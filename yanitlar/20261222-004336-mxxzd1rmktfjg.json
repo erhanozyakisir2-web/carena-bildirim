@@ -1,0 +1,8 @@
+{"v":1,"items":[{
+"id":"mxxzd1rmktfjg",
+"dept":"asistan",
+"replies":[{"dept":"asistan","text":"Erhan Bey, AUTOSHOP BOZEN için **341.702,24 TL tahsilatı onayınıza sundum** (22.12.2026). Onaylayana kadar kayda geçmez; onaylayınca cari bakiyesi 0 TL olmalı.\n\nTutarın **271.050,79 TL**'si vadesi geçen, **70.651,45 TL**'si henüz vadesi gelmemiş kısım. Paranın tamamı geldiyse onaylayın.\n\nBu tahsilat için ayrıca gelir kaydı açmayın, mükerrer olmasın."}],
+"report":null,
+"actions":[{"type":"tahsilat","cust":"AUTOSHOP BOZEN GMBH / İTALYA / B2B","amount":341702.24,"date":"2026-12-22","note":"Açık cari bakiyenin tamamı tahsil edildi (Erhan Bey talimatı)"}],
+"ideas":[]
+}]}
