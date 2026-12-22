@@ -1,0 +1,8 @@
+{"v":1,"items":[{
+"id":"mxxzany8d0c7e",
+"dept":"asistan",
+"replies":[{"dept":"asistan","text":"Erhan Bey, AUTO ISA tahsilat görevini **tamamlandı olarak kapatmak üzere onayınıza sundum**. Tahsilat işlenmiş, cari bakiyesi de 0 TL görünüyor. Uygulamada onaylayınca görev kapanacak.\n\nBugün tarihli diğer açık iş: **Şahin Otomotiv Hakan Bey ile görüşme.**"}],
+"report":null,
+"actions":[{"type":"gorev_tamam","title":"AUTO ISA carisinin açık bakiyesinin tamamını havale tahsilatı olarak işle (tarih: 22.12.2026)"}],
+"ideas":[]
+}]}
