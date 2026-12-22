@@ -1,0 +1,13 @@
+{"v":1,"items":[{
+  "id":"mxxz8ajrh8let",
+  "dept":"asistan",
+  "replies":[
+    {"dept":"asistan","text":"Erhan Bey, AUTO ISA için **287.774,76 TL tahsilatı onayınıza sundum** (havale, 22.12.2026). Siz uygulamada onaylayınca işlenecek; henüz kayda geçmedi. Konuyu Murat'a da ilettim."},
+    {"dept":"muhasebe","text":"Erhan Bey, tutar AUTO ISA carisindeki açık bakiyenin tamamıyla aynı; onaydan sonra bakiyenin 0 olması gerekir. Kaydı bu arada elle girdiyseniz onayı reddedin, mükerrer olmasın. Ayrıca gelir kaydı açmayın. İşlendiğini gördükten sonra ilgili görevi tamamlandı olarak kapatabilirsiniz."}
+  ],
+  "report":null,
+  "actions":[
+    {"type":"tahsilat","cust":"AUTO ISA","amount":287774.76,"date":"2026-12-22","note":"Havale tahsilatı - açık bakiyenin tamamı"}
+  ],
+  "ideas":[]
+}]}
