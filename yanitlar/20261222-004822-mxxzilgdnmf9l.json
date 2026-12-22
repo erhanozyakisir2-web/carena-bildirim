@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "mxxzilgdnmf9l",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Hayırlı olsun Erhan Bey, büyük adım. Kısa bir kontrol listesi ekledim. Netleştirmemiz gereken ilk konu: depodaki stok hangi şirket adına olacak, Belçika'da şirket var mı? İsterseniz maddeleri görev olarak açayım."
+    },
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, ilk sevkiyattan önce Belçika KDV kaydı ve EORI şart. AB dışı şirket adına stok tutulacaksa genellikle mali temsilci de gerekir. ET 14.000 izni alınırsa ithalat KDV'sini peşin ödemeyiz. Belçikalı bir müşavirle görüşelim."
+    },
+    {
+     "dept": "hukuk",
+     "text": "Erhan Bey, Enacore ürünlerinde tehlikeli sınıfta olanlar satıştan en az 48 saat önce Belçika Zehir Merkezi'ne bildirilmeli, etikete UFI kodu eklenmeli. Güvenlik bilgi formlarını, Felemenkçe etiketi ve REACH durumunu sevkiyattan önce kontrol edelim."
+    },
+    {
+     "dept": "ihracat",
+     "text": "Sanayi ürünlerinde A.TR ile gümrük vergisi avantajı var, ancak KDV ayrıca uygulanır. Bana Enacore ürün listesi, GTİP kodları ve güvenlik bilgi formları lazım. Tehlikeli madde sayılan ürünlerde nakliyeyi ADR'ye göre planlamalıyız."
+    },
+    {
+     "dept": "lojistik",
+     "text": "İlk parti için ürün, koli ve palet adetlerini çıkaralım; nakliye teklifini buna göre alırım. Depoda kimyasallarla parçalar ayrı alanlarda durmalı. Stok takibini baştan Belçika deposu olarak ayrı tutalım, Burak'la sisteme ekleyebiliriz."
+    }
+   ],
+   "report": {
+    "title": "Belçika deposu ilk kontrol listesi",
+    "body": "## Belçika deposu: ilk sevkiyat öncesi kontrol listesi\n**Önce netleşmeli:** Depodaki stok hangi şirketin adına olacak (Türkiye'deki şirket mi, Belçika'da kurulu/kurulacak bir şirket mi)? Aşağıdaki yükümlülükler buna göre değişir.\n\n## Vergi ve gümrük\n- AB dışı şirket Belçika'da stok tutacaksa KDV kaydı ve genellikle yerel mali temsilci gerekir.\n- ET 14.000 izni ile ithalat KDV'si peşin ödenmeden beyannamede gösterilebilir. Teminat istenip istenmediği müşavire sorulmalı.\n- Belçika KDV numarasına bağlı EORI numarası alınmalı.\n- Sanayi ürünlerinde A.TR ile gümrük birliği avantajı kullanılır; A.TR KDV'yi kaldırmaz. GTİP kodları ürün bazında doğrulanmalı.\n\n## Enacore ürünleri (kimyasal)\n- Tehlikeli sınıfındaki karışımlar, piyasaya sürülmeden en az 48 saat önce Belçika Zehir Merkezi'ne bildirilmeli; etikette UFI kodu olmalı. Bildirim ücretlidir.\n- Etiket dili (Heusden-Zolder Flaman bölgesinde, Felemenkçe beklenir), güvenlik bilgi formları ve REACH ithalatçı yükümlülükleri ayrıca doğrulanmalı.\n\n## Yedek parça\n- Parça listesi, GTİP kodları ve tip onayı gerektiren parçaların belgeleri sevkiyattan önce hazırlanmalı.\n\n## Not\nBu bir ön taramadır; kaynakların bir kısmı danışmanlık sitesidir. Etiket dili, REACH ve parça onayı maddeleri bu araştırmada kaynakla doğrulanmadı. Belçikalı mali müşavir ve mevzuat danışmanıyla teyit edilmeli.",
+    "sources": [
+     {
+      "url": "https://www.avalara.com/us/en/vatlive/country-guides/europe/belgium/fiscal-representative-belgium.html",
+      "title": "Avalara: Belçika mali temsilci"
+     },
+     {
+      "url": "https://www.eurofiscalis.com/en/et-14000-vat-deferment-belgium/",
+      "title": "Eurofiscalis: ET 14.000 KDV erteleme"
+     },
+     {
+      "url": "https://www.health.belgium.be/en/notification-poison-centre",
+      "title": "Belçika Sağlık Bakanlığı: Zehir Merkezi bildirimi"
+     },
+     {
+      "url": "https://www.centreantipoisons.be/entreprises/english/how-declare/notification-dangerous-mixtures",
+      "title": "Belçika Zehir Merkezi: tehlikeli karışım bildirimi"
+     },
+     {
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/content/eu-turkiye-customs-union",
+      "title": "Avrupa Komisyonu: AB–Türkiye Gümrük Birliği"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
