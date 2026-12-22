@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-P9Si_OqTM1sFR2U8HTY",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. Bugün öncelik Durlas ve Akkaya B2B başvuruları ile Hakan Bey görüşmesi; yarına Enacore pazaryeri yüklemesi var. Geciken görev ve yakın ödeme yok, ancak toplam 72.380 TL'lik 3 teklifin süresi geçmiş."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 22.12.2026",
+    "body": "## Özet\nGeciken görev görünmüyor; 7 gün içinde ödeme ve 14 gün içinde borç vadesi yok. Asıl risk **süresi geçmiş 3 teklif** ve **26.12'ye yığılan işler**.\n\n## Bugün mutlaka (22.12)\n- **B2B başvuruları: Durlas, Akkaya** (Defne, saat 09:20, yüksek). Kayıtta hâlâ açık görünüyor; yapılmadıysa bugün kapatılmalı.\n- **Şahin Otomotiv, Hakan Bey ile görüşme** (sorumlu atanmamış).\n\n## Yarın (23.12)\n- **Enacore ürünlerinin pazaryerlerine yüklenmesi.** Ürün listesi, görsel ve fiyatlar bugün hazırlanmalı.\n\n## Geciken işler\n- Görev listesinde geciken yok (0).\n\n## Ödeme, tahsilat, borç\n- 7 gün içinde ödenecek gider: yok.\n- 7 gün içinde beklenen tahsilat: yok.\n- 14 gün içinde borç vadesi: yok.\n- Aralık: gelir 892.729 TL, gider 134.694 TL, tahsilat 722.556 TL.\n\n## Bekleyen teklifler (toplam 72.380 TL, üçünün de süresi geçmiş)\n- Enes Alper Temel: 49.200 TL (26.11)\n- Ertuğrul Sadıkoğlu: 17.000 TL (25.11)\n- Ertuğrul Sadıkoğlu: 6.180 TL (15.12)\n\n## Bu hafta (son tarih 26.12, Cumartesi)\n- **Yüksek:** Carena Group ve Carenaparts web sitesi.\n- **Görüşmeler:** Bbs Vof (Belçika), Martaş, Başarı, Onper/Bilal, Ali Hakan (Japon Oto web servis).\n- **Diğer:** Setha Otomotiv faturası, kurumsal Enacore mailleri, B2B içerik listesi, Carenaparts kartvizitleri.\n\n## Riskler\n- 26.12 hafta sonu; işleri fiilen **25.12 Cuma** bitecek gibi planlayın.\n- 25.12 Belçika'da resmi tatil; Bbs Vof görüşmesi **24.12'ye kadar** yapılmalı.\n- Durlas ve Akkaya başvuruları listede **hem bugün hem bu hafta** ayrı görev olarak duruyor. Mükerrer olanları uygulamadan elle silebilirsiniz.\n- Ali Hakan görevinde \"yarın bilgi ver\" yazıyor; son tarih 26.12 olsa da söz verilen gün daha erken olabilir.\n\n## Önerdiğim 3 öncelik\n1. Durlas ve Akkaya B2B başvurularını bugün bitirmek.\n2. Enacore pazaryeri yüklemesini yarına yetiştirmek (E-Ticaret ve Katalog ile).\n3. Süresi geçmiş teklifleri aramak; önce Enes Alper Temel (49.200 TL), ilgi sürüyorsa yeni geçerlilik tarihiyle yenilemek.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9Si_OqTM1sFR2U8HTZ",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, yakın ödeme baskısı yok ama 122.878,80 TL'lik satışın açıklaması tutarla uyuşmuyor ve bugünkü 712.174,43 TL tahsilat bankayla eşleştirilmeli."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 22.12.2026",
+    "body": "## Sonuç\n**Temiz değil: birkaç kayıt teyit istiyor.** Kesin mükerrer görünen kayıt yok. Kayıt eklemedim.\n\n## Öncelikli kontrol\n- **15.12 · 122.878,80 TL satış:** açıklamada görünen kalemler 2 × 20 adet × 27,88 € = **1.115,20 €** ediyor. Bu, TL tutarını açıklamıyor. Açıklama eksik olabilir ya da tutar hatalı; faturayla ve kurla karşılaştırılmalı.\n- **Aynı kayıt:** Western Union ile tahsil edildiği yazıyor. Belgelendirme ve kayıt şeklini mali müşavire teyit ettirin.\n- **22.12 tahsilatları:** 341.702,24 TL, 287.774,76 TL ve 82.697,43 TL (toplam **712.174,43 TL**, aylık tahsilatın yaklaşık %99'u). Banka hareketleriyle eşleştirilmeli.\n\n## Eksik açıklama\n- 22.12 · 341.702,24 TL ve 287.774,76 TL tahsilat: notta müşteri adı yok.\n- 15.12 · 70.651,45 TL: açıklama yalnızca \"Satış\".\n- Telefon, ev interneti, doğalgaz, avukat (15.000 TL) ve dükkan kirası (27.000 TL) giderlerinde not boş.\n\n## Mükerrer kontrolü\n- 82.697,43 TL hem 15.12 satışında (B2B sipariş 41) hem 22.12 tahsilatında var. Satış ve tahsilatı gibi duruyor, mükerrer saymadım.\n- Tekliften otomatik oluşan ENA-2026-0027 (15.250 TL) ve ENA-2026-0024 (6.000 TL) için elle girilmiş ikinci kayıt görmedim.\n\n## Sınıflandırma\n- Anne ve baba telefonu, ev interneti ve doğalgaz (toplam **4.205,95 TL**) kişisel gider. Şirket kayıtlarında \"Kişisel\" olarak ayrıldığını kontrol edin.\n- Aypar (25.844,52 TL) ve Mercanlar (3.363,07 TL) borç ödemeleri gider listesinde. Kârlılık hesabında mal maliyetinin iki kez sayılmadığına bakılmalı.\n- Kira stopajı (gerekiyorsa) ve avukatın serbest meslek makbuzu dosyada olmalı.\n\n## Nakit ve vadeler\n- 7 gün içinde ödenecek gider ve 14 gün içinde borç vadesi **yok**.\n- Aralıkta tahsilat eksi gider: **587.862 TL**. Bu banka bakiyesi değildir; devir bakiyesi ve hesap bakiyeleri verilerde yok.\n- 7 gün içinde beklenen tahsilat görünmüyor.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
