@@ -1,0 +1,11 @@
+{"v":1,"items":[{
+"id":"mxxyspplumehu",
+"dept":"asistan",
+"replies":[
+{"dept":"asistan","text":"Erhan Bey, talimatınızı aldım ama **AUTO ISA tahsilatı henüz işlenmedi.** Açık bakiyenin tutarı bana gelen verilerde yok; rakam uyduramam. Murat'a ilettim. Cari ekranındaki TL tutarı yazmanız gerekiyor. Göreviniz zaten açık (bugün, yüksek öncelik), yenisini açmadım."},
+{"dept":"muhasebe","text":"Erhan Bey, “tamamı” için bakiyeyi göremediğimden kayıt açmadım. Şunu yazın: **“AUTO ISA'dan …… TL havale tahsilatı, 22.12.2026.”** AUTO ISA cari listesinde görünüyorsa tahsilatı işlerim. Tutar dövizse veya alacak yalnızca Satışlar kaydındaysa, Satışlar ekranından elle girilmesi gerekir."}
+],
+"report":null,
+"actions":[],
+"ideas":[]
+}]}
