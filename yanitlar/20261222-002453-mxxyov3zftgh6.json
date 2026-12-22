@@ -1,0 +1,11 @@
+{"v":1,"items":[{
+"id":"mxxyov3zftgh6",
+"dept":"asistan",
+"replies":[
+{"dept":"asistan","text":"Erhan Bey, hayır, **AUTO ISA tahsilatı henüz eklenmedi.** Bu yazışmada Satışlar kayıtları ve açık bakiye bize gelmiyor. Göreviniz bugün tarihli ve yüksek öncelikli olarak açık. Murat'a da ilettim."},
+{"dept":"muhasebe","text":"Erhan Bey, ekleyemedim; herhangi bir kayıt açmadım. Bugün kapanması için Satışlar ekranında AUTO ISA'nın açık satışlarına kalan tutarları **havale, 22.12.2026** olarak girmeniz (veya yetkili birine girdirmeniz) gerekiyor. Sonunda açık bakiye 0 görünmeli. Ayrıca elle gelir kaydı açmayın, mükerrer olabilir."}
+],
+"report":null,
+"actions":[],
+"ideas":[]
+}]}
