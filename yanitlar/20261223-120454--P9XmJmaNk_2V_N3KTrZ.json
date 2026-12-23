@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-P9XmJmaNk_2V_N3KTrZ",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. Dünden iki iş gecikti (Durlas/Akkaya B2B başvuruları ve Hakan Bey görüşmesi), bugün pazaryeri yüklemesinin son günü. 12 iş cumartesiye yığılmış ve 72.380 TL'lik üç teklifin süresi dolmuş; öncelikleri brifinge yazdım."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 23.12.2026",
+    "body": "## Bugün mutlaka (23.12, Çarşamba)\n- **Enacore ürünlerini pazaryerlerine yükleme** (bugün son gün; sorumlu atanmamış, önerim E-Ticaret).\n- **Durlas ve Akkaya B2B başvuruları** (dünden gecikti, benim işim).\n- **Şahin Otomotiv Hakan Bey görüşmesi** (dünden gecikti; sorumlu yok).\n\n## Geciken işler\n- B2B başvuruları (Durlas, Akkaya) · **Defne** · 22.12 · yüksek\n- Hakan Bey görüşmesi · **atanmamış** · 22.12 · orta\n- Durlas ve Akkaya için 26.12 tarihli ayrı görevler de açık. Mükerrer görünüyor; başvurular yapılınca üçü birlikte kapatılmalı.\n\n## Bu hafta\n- **24.12:** Çamlıca Pet iade faturası kontrolü (Murat).\n- **26.12 (Cumartesi):** 12 iş aynı güne yığılmış. Perşembe ve Cuma'ya yaymanızı öneririm.\n  - Para/satış: Setha Otomotiv faturası; Martaş, Başarı, Onper (Bilal Bey) cari ve B2B açılışları; Kurumsal firmalara Enacore maili.\n  - Diğer: web siteleri (yüksek), Ali Hakan / Japon Oto web servis bilgisi, Bbs Vof, B2B içerik listesi, kartvizit.\n- Japon Oto görevinde \"yarın bilgi ver\" yazıyor ama tarih 26.12. Söz verilen gün daha erkense bugün dönülmeli.\n- Belçika'da 25.12 resmi tatil: **Bbs Vof görüşmesi bugün veya yarın** yapılmalı.\n\n## Ödeme, tahsilat, borç\n- Kayıtlarda 7 gün içinde gider veya tahsilat, 14 gün içinde borç vadesi **görünmüyor**.\n- Vergi tarihleri kayıtlarda yok: **28.12 KDV**, **31.12 SGK primi** (muhasebeciden teyit; ayrıntı Murat'ın raporunda).\n- Aralık: gelir 892.729 TL, gider 134.694 TL, tahsilat 722.556 TL.\n\n## Bekleyen teklifler (toplam 72.380 TL, üçünün de süresi dolmuş)\n- Enes Alper Temel · 49.200 TL · 26.11\n- Ertuğrul Sadıkoğlu · 17.000 TL · 25.11\n- Ertuğrul Sadıkoğlu · 6.180 TL · 15.12\n\n## Riskler\n- Süresi geçen teklifler eski fiyatla kabul edilebilir. Fiyatı kontrol edip yenilemek veya kapatmak gerekir.\n- Cumartesi yığılması haftaya sarkar; yıl sonu kapanışı (31.12) ile çakışır.\n\n## Önerdiğim 3 öncelik\n1. **B2B başvuruları ve Hakan Bey araması** (bugün öğleden sonra).\n2. **Pazaryeri yüklemesi** (bugün).\n3. **Enes Alper Temel teklifini yenileme ve Setha faturası** (yarın; en yakın gelir).",
+    "sources": [
+     {
+      "url": "https://indexdenetim.com.tr/vergi-takvimi",
+      "title": "Vergi takvimi Aralık 2026"
+     },
+     {
+      "url": "https://musavirlerkulubu.com.tr/mevzuat/takvim",
+      "title": "2026 Beyanname ve Bildirim Takvimi"
+     },
+     {
+      "url": "https://www.bozermalimusavirlik.com/vergi-takvimi/223-katma-deger-vergisinin-beyan-ve-odemesi/",
+      "title": "Kasım 2026 KDV beyan ve ödeme son günü"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9XmJmaNk_2V_N3KTr_",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, kesin mükerrer kayıt yok; ancak 22.12 tahsilatlarının banka teyidi, kişisel giderlerin ayrılması ve 28.12 KDV için hazırlık gerekiyor."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 23.12.2026",
+    "body": "## Sonuç\n**Tam temiz değil.** Kesin mükerrer kayıt görmedim; birkaç noktanın teyidi gerekiyor.\n\n## Kontrol edilecekler\n- **22.12 büyük tahsilatlar:** 341.702,24 + 287.774,76 + 82.697,43 = **712.174,43 TL**. Üçü de \"bakiyenin tamamı\". Banka ekstresiyle eşleştirilmeli.\n- **287.774,76 TL \"Havale tahsilatı\":** açıklamada müşteri adı yok; cariyi teyit edip açıklamaya yazalım.\n- **15.250 TL gelir (ENA-2026-0027, tekliften otomatik):** aynı satış elle veya faturadan ikinci kez girilmemiş olmalı.\n- **Borç ödemeleri gider olarak kayıtlı:** Aypar 25.844,52 ve Mercanlar 3.363,07 TL. Mal alışı daha önce gider yazıldıysa **çift gider** olur.\n- **Kişisel giderler:** Annem ve Babam telefon faturaları, Evim internet ve doğalgaz (toplam 4.205,95 TL). Şirket giderinden ayrılıp \"Kişisel\" altında izlenmeli.\n- **Eksik açıklama:** 21.12 ve 17.12 giderlerinin notu boş; 16.12'deki 2.900 ve 2.200 TL satışlarda tahsilat şekli yazılmamış.\n\n## Nakit durumu\n- Aralık: gelir 892.729 TL, gider 134.694 TL (fark 758.035 TL), tahsilat 722.556 TL.\n- Banka/kasa bakiyesi verilmediği için **eldeki nakdi söyleyemiyorum**.\n\n## Yaklaşan ödemeler\nKayıtlarda 7 günlük gider ve 14 günlük borç vadesi yok. Ancak takvimde şunlar var:\n- **28.12 (Pazartesi):** Kasım KDV beyanı ve ödemesi.\n- **28.12:** Muhtasar ve prim hizmet beyannamesi (26.12 hafta sonu; resmi takvimden teyit edilmeli).\n- **31.12:** Kasım SGK primi (kaynaklar tutarsız; mali müşavirden teyit edilmeli).\n\nTutarları bilmiyorum. Mali müşavirden alınıp gider takvimine girilmesini öneririm (Murat, 24.12).",
+    "sources": [
+     {
+      "url": "https://indexdenetim.com.tr/vergi-takvimi",
+      "title": "Vergi takvimi Aralık 2026"
+     },
+     {
+      "url": "https://musavirlerkulubu.com.tr/mevzuat/takvim",
+      "title": "2026 Beyanname ve Bildirim Takvimi"
+     },
+     {
+      "url": "https://www.bozermalimusavirlik.com/vergi-takvimi/223-katma-deger-vergisinin-beyan-ve-odemesi/",
+      "title": "Kasım 2026 KDV beyan ve ödeme son günü"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9XmJmaNk_2V_N3KTra",
+   "dept": "arge",
+   "replies": [
+    {
+     "dept": "arge",
+     "text": "Erhan Bey, üç fikir yazdım: Enacore için Belçika'ya konsantre seri, Carenaparts için haftalık stoktan hazır ihracat listesi, OtoBakımEvi için araca özel bakım kutusu. Maliyet ve talep henüz hesaplanmadı; ilk adımlar bunu ölçmek için."
+    }
+   ],
+   "report": {
+    "title": "Haftanın fikirleri · notlar",
+    "body": "## Mevzuat notu\n- AB'nin yeni deterjan tüzüğü (AB) 2026/405 yayımlandı; ana uygulama tarihi **23.09.2029**. Dijital ürün pasaportu getiriyor. Konsantre seri etiket ve verisini buna hazır kurgulamak faydalı olur. Ürünlerimizin kapsama girip girmediği ürün bazında kontrol edilmeli.\n- A.TR, Gümrük Birliği kapsamındaki sanayi ürünlerinde tercihli rejim sağlar; parça bazında koşullar gümrük müşaviriyle teyit edilmeli.\n- Konsantre ürünler CLP'de daha yüksek zararlılık sınıfına girebilir; etiket ve taşıma maliyeti buna göre hesaplanmalı.",
+    "sources": [
+     {
+      "url": "https://en.reach24h.com/news/industry-news/chemical/eu-detergents-and-surfactants-regulation-eu-2026-405",
+      "title": "EU Detergents Regulation (EU) 2026/405"
+     },
+     {
+      "url": "https://www.alomaliye.com/2023/04/11/gumruk-genel-tebligi-uluslararasi-anlasmalar-seri-no-10/",
+      "title": "Gümrük Genel Tebliği (Uluslararası Anlaşmalar) Seri No: 10"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": [
+    {
+     "title": "Belçika'ya konsantre profesyonel seri",
+     "summary": "Oto yıkama ve detailing işletmelerine seyreltilerek kullanılan 2-3 Enacore ürünü (şampuan, APC, cila) 5 L ambalajda. Su taşımayı azaltarak litre başına nakliyeyi düşürmeyi hedefler.",
+     "company": "Enacore",
+     "impact": "Belçika sevkiyatında kullanım litresi başına maliyet avantajı ve profesyonel müşteriye giriş; oran hesaplandıktan sonra netleşir.",
+     "firstStep": "Can: 8 Ocak'a kadar tek ürün (APC) için konsantre numune, seyreltme oranı, CLP sınıfı ve kullanım litresi maliyeti."
+    },
+    {
+     "title": "Haftalık 'stoktan hazır' ihracat listesi",
+     "summary": "Dört XML tedarikçinin stoklarından AB'de talep görebilecek parçaları OEM numarası, stok ve EUR fiyatla tek listede toplayıp hedef toptancılara haftalık göndermek.",
+     "company": "Carenaparts",
+     "impact": "Hedef firma listesiyle düzenli temas ve somut teklif; ek stok yatırımı gerektirmez.",
+     "firstStep": "BT ve İhracat: 8 Ocak'a kadar 100 kalemlik pilot liste; tedarikçi koşullarının yeniden satış ve yurt dışı paylaşımına uygunluğunu teyit et."
+    },
+    {
+     "title": "Araca özel periyodik bakım kutusu",
+     "summary": "Araç modeli ve motoruna göre filtre seti ile bir Enacore bakım ürününü tek kutuda satmak; OtoBakımEvi açılış ürünü.",
+     "company": "OtoBakımEvi",
+     "impact": "Sepet tutarını artırır, grup içi ürün ve tedarik kullanır; marj komisyon, kargo ve iade dahil hesaplanmalı.",
+     "firstStep": "E-Ticaret ve Katalog: 15 Ocak'a kadar en çok satılan 10 araç için set içeriği ve marj tablosu."
+    }
+   ]
+  }
+ ]
+}
