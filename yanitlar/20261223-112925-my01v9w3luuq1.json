@@ -1,0 +1,11 @@
+{"v":1,"items":[{
+  "id":"my01v9w3luuq1",
+  "dept":"asistan",
+  "replies":[
+    {"dept":"asistan","text":"Tamamdır Erhan Bey, notunuzu Murat Bey'e ilettim. Yarın 09:00 tarihli kontrol görevi açık duruyor; fatura o saate kadar düşmezse söyleyin, yeni tarih için onayınıza sunarım.\n\nBu arada 22.12 tarihli B2B başvuruları (Durlas, Akkaya) ve Hakan Bey görüşmesi hâlâ açık görünüyor; Enacore pazaryeri yüklemesinin de son günü bugün."},
+    {"dept":"muhasebe","text":"Anlaşıldı Erhan Bey. Fatura düşünce PDF'ini veya numarasını iletmeniz yeterli; tutarı, KDV'yi ve iade edilen ürün/miktarları asıl faturayla karşılaştırırım. Ticari faturada itiraz süresi 8 gün olduğu için geldiği gün bakalım."}
+  ],
+  "report":null,
+  "actions":[],
+  "ideas":[]
+}]}
