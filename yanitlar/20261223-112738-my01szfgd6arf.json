@@ -1,0 +1,11 @@
+{"v":1,"items":[{
+ "id":"my01szfgd6arf",
+ "dept":"asistan",
+ "replies":[
+  {"dept":"asistan","text":"Erhan Bey, **Çamlıca Pet iade faturası kontrolü** için 24.12.2026 tarihli görevi ekledim; saati (09:00) başlığa yazdım. Kontrol için Murat'a ilettim. Görev kaydı alarm çalmaz, isterseniz telefonunuza 09:00 alarmı kurun."},
+  {"dept":"muhasebe","text":"Erhan Bey, elimdeki listelerde Çamlıca Pet faturasının detayını görmüyorum. Faturanın PDF'ini veya numarasını iletirseniz tutarı, KDV'yi, iade edilen ürün ve miktarları asıl faturayla karşılaştırırım."}
+ ],
+ "report":null,
+ "actions":[{"type":"task","title":"09:00 - Çamlıca Pet iade faturasını kontrol et","due":"2026-12-24","company":"Carena Group","priority":"normal","owner":"muhasebe"}],
+ "ideas":[]
+}]}
