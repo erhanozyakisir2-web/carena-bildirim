@@ -1,0 +1,122 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-P9by6tNDKwclaAKV2yI",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. Geciken görev ve kayıtlı yakın vade yok; ancak üç teklifin (72.380 TL) süresi dolmuş, cumartesiye de 10 görev yığılmış. Önerim Cuma görüşme ve faturalarını kapatmak, teklifleri canlandırmak ve cumartesi işlerini dağıtmak."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 24.12.2026",
+    "body": "## Bugün yapılacak\n- **Çamlıca Pet iade faturası kontrolü** (Murat, 09:00). Saati geçti, kayıtlarda hâlâ açık görünüyor; teyit edilmeli.\n- Yarının hazırlığı: Setha faturası ile Durlas ve Akkaya B2B başvuru bilgileri bugünden hazır olsun.\n\n## Geciken işler\n- Kayıtlarda geciken görev **yok**.\n\n## Yarın (25.12 Cuma)\n- 09:20 B2B başvuruları: Durlas, Akkaya (Defne, yüksek)\n- 10:00 Şahin Otomotiv, Hakan Bey görüşmesi (görev notunda saat 10; sorumlu atanmamış)\n- Setha Otomotiv faturası (sorumlu atanmamış; öneri: Murat)\n- Carena Group ve Carenaparts web sitesi (yüksek, sorumlu atanmamış)\n\n## Vadeler\n- 7 gün içinde kayıtlı ödeme ve tahsilat, 14 gün içinde kayıtlı borç vadesi **yok**. Vergi, SGK ve maaş kalemleri girilmemiş olabilir; Murat'ın raporuna bakınız.\n- Bu ay: gelir 892.729 TL, gider 135.194 TL, tahsilat 722.556 TL.\n\n## Bekleyen teklifler (üçünün de süresi dolmuş, toplam 72.380 TL)\n- Enes Alper Temel: 49.200 TL (26.11)\n- Ertuğrul Sadıkoğlu: 17.000 TL (25.11)\n- Ertuğrul Sadıkoğlu: 6.180 TL (15.12)\n\n## Önerdiğim 3 öncelik\n1. **Cuma işlerini kapatmak:** Şahin Otomotiv görüşmesi, Setha faturası, B2B başvuruları.\n2. **Teklifleri canlandırmak (Zeynep, 25.12):** önce Enes Alper Temel; fiyat teyit edilip yeni geçerlilik tarihiyle tekrar gönderilsin.\n3. **Cumartesi yığılmasını dağıtmak:** 26.12'ye 10 görev yazılmış. Müşteri aramaları cumaya, kalanlar 28.12 Pazartesi'ye alınsın.\n\n## Riskler\n- **Mükerrer görev:** 25.12'deki \"Durlas, Akkaya\" başvurusu, 26.12'deki ayrı Durlas ve Akkaya görevleriyle aynı görünüyor.\n- **Belçika:** 25.12 tatil, 26.12 cumartesi. BBS Vof görüşmesi 28.12 sonrasına kalabilir.\n- Ali Hakan / Japon Oto web servis için bilgi bekliyor (son tarih 26.12); cuma dönüş yapılsın.\n- Enacore pazaryeri yüklemesinin son tarihi 30.12; hazırlık pazartesiye bırakılırsa sıkışır.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9by6tNDKwclaAKV2yJ",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, kesin mükerrer kayıt görmedim; iki tahsilatta müşteri adı eksik, kişisel giderlerin şirketi ve 28.12 vergi ödemeleri teyit edilmeli."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 24.12.2026",
+    "body": "## Sonuç\nSon 7 günde (9 kayıt) **kesin mükerrer görünmüyor**. Teyit edilmesi gereken 3 nokta var.\n\n## Kontrol edilecekler\n- **Yüksek tutarlı tahsilatlar (22.12):** 341.702,24 TL, 287.774,76 TL ve 82.697,43 TL; toplam **712.174,43 TL**, bu ayki tahsilatın büyük kısmı. Banka ekstresiyle eşleştirilmeli.\n- **Müşteri adı eksik:** 341.702,24 TL (\"Açık cari bakiyenin tamamı\") ve 287.774,76 TL (\"Havale tahsilatı\") açıklamalarında müşteri yazmıyor. Tutarlar farklı, ama cari karttan teyit edilmeli.\n- **Kişisel giderler:** Annem ve Babam telefon faturaları, Evim interneti ve doğalgazı **Kişisel** şirkete işlenmiş olmalı; şirket alanı bu listede görünmüyor.\n- Küçük eksik: 5 gider kaydının (toplam 4.778,95 TL) notu boş; kalem adı dolu.\n- Gelir: 15.250 TL (ENA-2026-0027, tekliften otomatik); olağandışı bir durum yok.\n\n## Ödemeler ve nakit\n- Sistemde 7 günlük ödeme ve 14 günlük borç vadesi **yok**.\n- Bu ay tahsilat eksi gider **587.362 TL**. Bu banka bakiyesi değildir; bakiye verisi elimde yok.\n- **28.12 Pazartesi:** genel vergi takvimine göre Kasım KDV ve muhtasar için son gün. Sistemde görünmüyor; mali müşavirle tutarı ve tarihi teyit edelim.\n- 2027 asgari ücreti net 36.521,10 TL, brüt 42.966 TL olarak açıklandı; Ocak bordro bütçesine işlenmeli.",
+    "sources": [
+     {
+      "url": "https://www.milligazete.com.tr/kdv-son-odeme-tarihi-2026-ne-zaman-kasim-ayi-kdv-1-ve-kdv-2-beyanname-verme-suresi-odeme-gunu-uzatildi-mi",
+      "title": "Milli Gazete: Kasım 2026 KDV son ödeme tarihi"
+     },
+     {
+      "url": "https://faturaport.com/blog/vergi/aralik-2026-gib-vergi-takvimi-e-defter-ve-tasdikler",
+      "title": "Faturaport: Aralık 2026 vergi takvimi"
+     },
+     {
+      "url": "https://aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454",
+      "title": "AA: 2027 asgari ücreti"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9by6tNDKwclaAKV2yK",
+   "dept": "satis",
+   "replies": [
+    {
+     "dept": "satis",
+     "text": "Erhan Bey, üç fırsat: pazaryerinde set kurgusu, nakit sıkışan alıcılara esnek B2B teklifi ve Mart'taki Automechanika Istanbul. İki tehdit: yılbaşında işçilik maliyeti artışı ve AB etiket/PFAS uyumu."
+    }
+   ],
+   "report": {
+    "title": "Pazar ve rakip taraması · 24.12.2026",
+    "body": "## Sonuç\nÖncelik: 30.12'deki pazaryeri yüklemesini **set ve sepet eşiği** kurgusuyla açmak.\n\n## 3 fırsat\n- **Enacore pazaryeri açılışı:** Türk detailing satıcılarında sepet eşiğine bağlı ücretsiz kargo (1.000 / 2.000 / 3.000 TL) ve sert indirimler görülüyor (Vonixx %30, Factor360 1+1; kampanya tarihleri doğrulanamadı). Öneri: derin indirim yerine bakım seti. Sorumlu: E-Ticaret ve Zeynep, 30.12.\n- **Carenaparts B2B kazanımı:** OSS 2026 3. çeyrek anketinde üyelerin %80,9'u nakit akışını, %70,6'sı maliyet artışını sorun gösteriyor. Öneri: düşük minimum sipariş, az stok tutturan hızlı tedarik; vade ancak risk limitiyle. Martaş, Başarı ve Onper görüşmelerinde kullanılabilir.\n- **Automechanika Istanbul, 24–27 Mart 2027:** Enacore fason ve bayilik ile Carenaparts ihracatı için. Öneri: stant mı ziyaret mi kararı ve hedef firma randevuları; 15.01'e kadar.\n\n## 2 tehdit\n- **Maliyet:** asgari ücret 1 Ocak 2027'de yaklaşık %30 artıyor (net 36.521,10 TL). Enacore fiyat listesi ve fason teklifleri yılbaşından önce gözden geçirilmeli.\n- **AB uyumu:** CLP'nin bazı etiket, reklam ve uzaktan satış hükümleri 1 Ocak 2028'e ertelendi; bir kısmının 2030'a kalması için geçici uzlaşma var, resmi kabulünü doğrulayamadım. AB için genel PFAS kısıtlaması da Komisyon aşamasında; seramik ve wax formüllerimizde PFAS olup olmadığı kontrol edilmeli (Ar-Ge). Bu ürünlere etkisi henüz net değil.\n\n## Rakip notları\n- Almanya'da bir pazar raporuna göre ana akım oto şampuanı litresi 8–15 avro, wax 10–25 avro (tek kaynak).\n- Avrupa parça dağıtımında yoğunlaşma sürüyor: 3 Aralık tarihli bir şirket duyurusuna göre Alliance Automotive Group, Almanya'da TPG'nin parça bölümünün marka haklarını aldı.\n- Aralık 2026'ya ait bir yedek parça fiyat artışı duyurusu bulamadım.",
+    "sources": [
+     {
+      "url": "https://www.autoclub.com.tr/autoclub-oto-bakim-urunlerinde-150-tlden-baslayan-kampanya/",
+      "title": "AutoClub kampanyası"
+     },
+     {
+      "url": "https://tulparstore.com/",
+      "title": "Tulpar Store kampanyaları"
+     },
+     {
+      "url": "https://detayon.com/",
+      "title": "detayON"
+     },
+     {
+      "url": "https://www.otobakimdunyasi.com.tr/",
+      "title": "Oto Bakım Dünyası"
+     },
+     {
+      "url": "https://foreks.com/haber/detay/6ae8094858b1b941c2095d3e/PICNEWS/tr/otomotiv-satis-sonrasi-sektorunde-nakit-akisi-sorunlari-ilk-siraya-yukseldi-02-11-26",
+      "title": "Foreks: OSS 2026 3. çeyrek anketi"
+     },
+     {
+      "url": "https://www.oss.org.tr/tr/sections/duyurular/main/automechanika-istanbul-2027",
+      "title": "OSS: Automechanika Istanbul 2027"
+     },
+     {
+      "url": "https://aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454",
+      "title": "AA: 2027 asgari ücreti"
+     },
+     {
+      "url": "https://en.reach24h.com/news/industry-news/chemical/eu-delays-clp-implementation-dates-to-2028",
+      "title": "REACH24H: CLP tarihleri 2028'e ertelendi"
+     },
+     {
+      "url": "https://www.produktkanzlei.com/en/2026/06/24/provisional-agreement-on-the-chemicals-omnibus-omnibus-vi/",
+      "title": "Produktkanzlei: Omnibus VI geçici uzlaşması"
+     },
+     {
+      "url": "https://www.lexology.com/library/detail.aspx?g=f10c7633-ac49-4b32-a5e7-c5b118dba6ef",
+      "title": "Lexology: ECHA PFAS nihai görüşleri"
+     },
+     {
+      "url": "https://www.indexbox.io/store/germany-kw-car-wash-soap-840-market-analysis-forecast-size-trends-and-insights/",
+      "title": "IndexBox: Almanya oto şampuanı"
+     },
+     {
+      "url": "https://www.indexbox.io/store/germany-kw-car-polish-wax-840-market-analysis-forecast-size-trends-and-insights/",
+      "title": "IndexBox: Almanya polish/wax"
+     },
+     {
+      "url": "https://www.newmediawire.com/news/tpg-sells-auto-parts-division-7091741",
+      "title": "NewMediaWire: TPG Auto Parts satışı"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
