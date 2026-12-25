@@ -1,0 +1,105 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-P9h3XfKDE7JUBzTlWoN",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. Geciken işiniz yok; bugün Setha faturası ve web sitesi var, yarın (cumartesi) ise 11 görevin vadesi doluyor, aramaları bugüne çekmenizi öneririm. Bir de KKDİK için 31.12 tarihini kontrol ettirelim."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 25.12.2026",
+    "body": "## Sonuç\nGeciken görev yok. Asıl risk yığılma: **11 görevin vadesi yarın (26.12, cumartesi)**.\n\n## Bugün mutlaka\n- **Setha Otomotiv faturasını kesin** (Muhasebe).\n- **Carena Group ve Carenaparts web sitesi** (yüksek öncelik, BT). Tamamı bugün bitmeyecekse sayfa listesi ve taslakla başlayalım, yeni tarih verelim.\n\n## Yarın vadeli (çoğunda sorumlu belirtilmemiş)\n- B2B başvuruları: Durlas, Akkaya (Defne, yüksek)\n- Ali Hakan / Japon Oto web servis bilgisi\n- Görüşmeler: Bbs Vof (Belçika), Martaş, Başarı, Onper / Bilal (cari açılışı)\n- Kurumsal firmalara Enacore maili\n- B2B içerik listesi, Carenaparts kartvizit tasarımı\n- Not: Durlas ve Akkaya başvuruları listede ayrıca iki görev olarak da duruyor (**mükerrer**).\n\nSırada: Enacore ürünlerinin pazaryerlerine yüklenmesi (30.12).\n\n## Vadeler\n- 7 gün içinde ödenecek gider veya beklenen tahsilat görünmüyor.\n- 14 gün içinde vadesi gelen borç görünmüyor.\n\n## Bekleyen teklifler (ikisinin de süresi dolmuş)\n- Ertuğrul Sadıkoğlu, 6.180 TL (15.12)\n- Ertuğrul Sadıkoğlu, 17.000 TL (25.11)\n\nArayıp yenileyelim ya da kapatalım (Satış).\n\n## Önerdiğim 3 öncelik\n1. **Bugün:** Setha faturası.\n2. **Bugün:** Japon Oto, Martaş, Başarı ve Onper aramalarını cumartesiye bırakmayalım.\n3. **Pazartesi en geç:** KKDİK 31.12 tarihinin Enacore hammaddelerini kapsayıp kapsamadığını netleştirelim (Selin'in notu).\n\n## Riskler\n- Cumartesi görüşmelerinde muhataplara ulaşılamayabilir.\n- 1 Ocak'ta e-Arşiv, ceza ve GEKAP tutarlarında değişiklikler yürürlüğe giriyor.\n- Bugünkü 200.000 TL'lik Peugeot 407 alış kaydının açıklaması yok (Murat'ın notu).",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9h3XfKDE7JUBzTlWoO",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, mükerrer kayıt görmedim; ancak 200.000 TL'lik Peugeot 407 alışı, 9.750 TL'lik araç kaydı ve iki büyük tahsilatın belge/cari teyidi gerekiyor."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 25.12.2026",
+    "body": "## Sonuç\n**Temiz değil**: kesin mükerrer kayıt görmedim, ancak teyit isteyen kayıtlar var. Kayıt eklemedim, değiştirmedim.\n\n## Kontrol edilmesi gerekenler\n- **25.12, alış 200.000 TL, Peugeot 407:** Olağandışı tutar, açıklama yok. Alış belgesi (fatura / noter satışı), kimin adına alındığı ve demirbaş mı satış amaçlı mı olduğu girilmeli. Binek otomobil KDV'si, faaliyeti araç ticareti veya kiralama olanlar dışında kural olarak indirilemez; mali müşavirle teyit edin.\n- **25.12, gelir 9.750 TL, \"ARAÇ SATIŞI İÇİN GÖNDERİLDİ\":** Kalem adı bir açıklama cümlesi. \"Gönderildi\" ifadesi nedeniyle yönü de kontrol edilmeli: gelen para mı, giden para mı?\n- **25.12, alış 2.300 TL, Sigorta & İMM:** Açıklama yok; araç plakasıyla ilişkilendirilmeli.\n- **22.12, tahsilat 341.702,24 TL ve 287.774,76 TL:** Notta müşteri adı görünmüyor. Cari adı ve banka dekontu ile eşleştirin.\n- **22.12, tahsilat 82.697,43 TL (Auto Pjes Shemi):** Banka girişiyle teyit edin.\n- **22.12, gelir 15.250 TL (ENA-2026-0027):** Tekliften otomatik oluşmuş; aynı satış elle ikinci kez girilmemeli.\n- **21.12, Annem / Babam telefon ve Evim İnternet:** Kişisel giderler. \"Kişisel\" altında ayrıştırılmalı, şirket giderine karışmamalı.\n\n## Ödemeler ve nakit\n- 7 gün içinde ödenecek gider, 14 gün içinde borç vadesi görünmüyor.\n- Aralık: gelir 902.479 TL, gider 135.194 TL, tahsilat 722.556 TL. Gelir ile tahsilat toplanmamalı (aynı satış iki kez sayılabilir).\n- 22.12'deki üç tahsilat toplam 712.174,43 TL.\n- Banka bakiyesi verilmediği için net nakit durumunu söyleyemem.\n\n## Uyarı\nYıl sonu: cari mutabakatlar ve döviz carilerde kur farkı değerlemesi 31.12 itibarıyla yapılmalı.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-P9h3XfKDE7JUBzTlWoP",
+   "dept": "hukuk",
+   "replies": [
+    {
+     "dept": "hukuk",
+     "text": "Erhan Bey, en acil konu KKDİK'in 31.12.2026 tarihi: Enacore hammaddeleri kapsamda mı, pazartesi netleştirelim. 1 Ocak'ta e-Arşiv, e-ticaret cezaları ve GEKAP değişiklikleri de yürürlüğe giriyor."
+    }
+   ],
+   "report": {
+    "title": "Haftalık mevzuat notu · 25.12.2026",
+    "body": "## Sonuç\nEn acil konu **KKDİK: 31.12.2026**. 21-25 Aralık'ta bizi etkileyen yeni bir e-ticaret, ihracat veya KDV düzenlemesi bulamadım (tarama tam değil); aşağıdakilerin çoğu önceki haftalardan. Kaynaklar arama özetlerinden; bazı sayfalar ağ kısıtı nedeniyle açılamadı.\n\n## 1. KKDİK asıl kayıt (6 gün)\n- İlk dilim: yılda 1000 ton ve üzeri maddeler, 100 ton ve üzeri H400/H410 maddeler, 1 ton ve üzeri Kategori 1A/1B maddeler (kaynaklar kapsamı birebir aynı yazmıyor). Erteleme haberi bulamadım.\n- **Etki:** Enacore hammaddeyi doğrudan ithal ediyorsa yükümlü olabilir; yerli alımda tedarik sürekliliği etkilenebilir.\n- **Yapılacak (Ar-Ge + İthalat, 28.12):** madde, tonaj, sınıf listesi çıkarılsın; tedarikçilerden kayıt teyidi istensin.\n\n## 2. e-Belge (1 Ocak 2027)\n- 598 No'lu VUK Tebliği (RG 24.11.2026) e-Arşiv kurallarını değiştiriyor. 2027 fatura düzenleme haddinin ilanını bulamadım; 2026 haddi 12.000 TL.\n- **Yapılacak (Muhasebe, 31.12):** e-Fatura / e-Arşiv kurulumunu ve yeni had tebliğini kontrol edin.\n\n## 3. E-ticaret cezaları\n- 6563 sayılı Kanun cezaları 2027'de %27,83 artıyor (RG 16.12.2026).\n- **Yapılacak (E-Ticaret):** enacore.com.tr'de ETBİS, mesafeli satış ve ileti onayı metinleri gözden geçirilsin; OtoBakımEvi açılmadan hazır olsun.\n\n## 4. GEKAP 2027\n- 2027/1 sayılı Tebliğ (RG 18.12.2026), yeni tutarlar 1 Ocak'ta.\n- **Etki / yapılacak:** Enacore ambalajlarının maliyetine yansıtılsın, beyan yükümlülüğü teyit edilsin (Muhasebe + Operasyon).\n\n## 5. Gümrük ve ihracat\n- 219 seri No'lu Gümrük Genel Tebliği (RG 10.12): fazla çalışma ücreti ihracatta 176 TL, diğer işlemlerde 415 TL.\n- Tek kaynağa göre AB'de 2027'de bazı 8 haneli ürün kodları değişiyor. **Ocak sevkiyatından önce GTİP kontrolü** yapılmalı (İhracat).\n\n## 6. AB etiketleme (Belçika deposu)\n- Revize CLP'nin bazı etiketleme hükümlerinin 01.01.2030'a ertelendiği bildiriliyor; AB Resmi Gazetesi'nde yayımını teyit edemedim. Mevcut CLP ve UFI yükümlülükleri devam eder, etiket basarken buna güvenmeyin.\n\n## 7. KVKK ve diğer\n- E-ticarete özel yeni bir Kurul kararı bulamadım. Teknosa veri ihlali duyurusu hatırlatma: ihlalde 72 saat içinde bildirim planımız hazır olmalı.\n- KDV Genel Uygulama Tebliği değişikliği (Seri 59) henüz **taslak**.\n- 25.12 tarihli motorlu taşıt ticareti yönetmeliği değişikliği bazı süreleri 01.07.2027'ye uzatıyor; araç alım satımımız ticari boyuta gelirse ayrıca inceleriz.",
+    "sources": [
+     {
+      "url": "https://www.ekolcevre.com/blog/30-eylul-kkdik-son-tarihi",
+      "title": "Ekol Çevre: KKDİK son tarihleri"
+     },
+     {
+      "url": "https://bilgicevre.com.tr/haber/kimyasallarin-kayit-tarihleri-uzatildi",
+      "title": "Bilgi Çevre: KKDİK kayıt takvimi"
+     },
+     {
+      "url": "https://www.alomaliye.com/2026/11/24/vergi-usul-kanunu-genel-tebligi-sira-no-598-vuk-598/",
+      "title": "Alomaliye: VUK Genel Tebliği 598"
+     },
+     {
+      "url": "https://isletmerotasi.com.tr/blog/fatura-duzenleme-siniri-2027/",
+      "title": "Fatura düzenleme sınırı 2027"
+     },
+     {
+      "url": "https://www.yenicaggazetesi.com/2027-e-ticaret-ve-perakende-cezalari-resmi-gazetede-yayimlandi-1098710h.htm",
+      "title": "2027 e-ticaret ve perakende cezaları"
+     },
+     {
+      "url": "https://www.yenicaggazetesi.com/2027-geri-kazanim-katilim-payi-gekap-tutarlari-resmi-gazetede-yayimlandi-1098938h.htm",
+      "title": "2027 GEKAP tutarları"
+     },
+     {
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm",
+      "title": "Resmî Gazete 10.12.2026: Gümrük Genel Tebliği"
+     },
+     {
+      "url": "https://sanayigazetesi.com.tr/dis-ticaret/ihracatcilar-icin-kritik-tarih-1-ocak-avrupa-birligi-hepsini-yeniliyor-272915",
+      "title": "AB 2027 ürün kodu değişiklikleri"
+     },
+     {
+      "url": "https://gsmglobalnews.com/article/d20261119-sub3415-euchem1.html",
+      "title": "CLP erteleme: Konsey onayı"
+     },
+     {
+      "url": "https://www.kvkk.gov.tr/Icerik/9290/kamuoyu-duyurusu-veri-ihlali-bildirimi-teknosa-ic-ve-dis-ticaret-anonim-sirketi",
+      "title": "KVKK: veri ihlali duyurusu"
+     },
+     {
+      "url": "https://www.alomaliye.com/2026/12/18/18-aralik-2026-tarihli-resmi-gazetede-yayimlanan-mevzuat/",
+      "title": "Alomaliye: 18.12.2026 mevzuatı"
+     },
+     {
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm",
+      "title": "Resmî Gazete 25.12.2026: motorlu taşıt ticareti"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
