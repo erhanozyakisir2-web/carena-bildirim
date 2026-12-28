@@ -1,0 +1,124 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "my77ag73bqc7x",
+   "dept": "toplanti",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Erhan Bey, toplantı önerisi hibrit model: şimdilik yurt içinden konsantre alıp ilerleyelim, hacmi kanıtlanan ürünü sonra kendi formülümüze geçirelim. Maliyet verimiz olmadığı için teklif ve hesap görevlerini ekledim. İthalat yapıyorsak KKDİK durumu ayrıca hemen teyit edilmeli."
+    }
+   ],
+   "report": {
+    "title": "Toplantı: Enacore konsantre mi, kendi üretim mi?",
+    "body": "## Gündem\nEnacore üretiminde konsantre alıp mı ilerlemeliyiz, kendimiz mi üretmeliyiz?\n\n## Karar önerisi\n**Hibrit model: şimdilik yurt içinden konsantre alın, seyreltme ve dolumu yönetin; formülü hemen kendiniz kurmayın.** İlk 3–5 üründe 3–6 ay satış verisi toplayın. Hacmi ve marjı kanıtlanan ürünü kendi formülünüze geçirin. Kendi üretime geçiş ölçütü önerimiz: ek yatırım kendini 12 ay içinde ödüyorsa.\n\n**Veri uyarısı:** Kayıtlarda satış adedi, hacim, birim maliyet, ekipman ve tedarikçi teklifi yok. Bu yüzden maliyet üstünlüğü henüz hesaplanamıyor.\n\n## Başabaş hesabı\n- Litre başı kazanç = konsantreyle litre maliyeti − kendi üretim litre maliyeti (hammadde, işçilik, fire, kalite testi dahil)\n- Geri ödeme süresi (ay) = yatırım (ekipman, test, belge) ÷ (litre başı kazanç × aylık litre)\n\n## Departman görüşleri\n- **Defne (Asistan):** Açık işlerde 30.12 pazaryeri yüklemesi ve 04.01 tarihli çok sayıda görev var. Üretim kararı bu takvimi aksatmamalı; karar toplantısını 05.02.2027'ye koyalım.\n- **Zeynep (Satış & Pazarlama):** Öncelik hızla satılabilir ürün gamı. Konsantreyle daha çabuk çeşit çıkarırız. İtirazım: herkesin alabildiği bir konsantreyle farklılaşamayız, en az koku, renk ve performans bize özel olmalı.\n- **Emre (B2B & Bayi):** Bayi siparişi koli bazlı olduğu için süreklilik şart. Parti tutarlılığı ve termini yazılı olmayan tedarikçiyle bayiye söz vermeyelim.\n- **Ece (E-Ticaret):** Pazaryerinde komisyon, kargo ve iade sonrası marj belirleyici. Her ürün için iki senaryonun şişe başı maliyetini görmeden fiyat vermeyelim.\n- **Kerem (Tasarım):** İki modelde de marka algısını etiket ve ambalaj taşır. Etiketi zorunlu SEA bilgilerine ve seyreltme talimatına yer kalacak şekilde tasarlayalım.\n- **Ozan (Ürün & Katalog):** Her ürüne teknik föy, güvenlik bilgi formu (GBF) ve parti numarası gerekir. Konsantre tedarikçisinden GBF, spesifikasyon ve analiz sertifikası vermesini şart koşalım.\n- **Can (Ar-Ge):** Konsantreyi suyla açmak basit görünür ama koruyucu oranı da seyrelir. Her seyreltmede koruyucu takviyesi, pH, stabilite ve mikrobiyolojik test gerekir. Zeynep'e katılıyorum; önce tedarikçiyle özel versiyon, sonra kendi formülümüz.\n- **Deniz (İthalat & İhracat):** İthal konsantre KKDİK yükümlülüğünü bize getirebilir; yurt içi alım başlangıçta daha sade. Belçika için tehlikeli karışımlarda UFI ve zehir merkezi bildirimi gerekir. Yeni AB Deterjan Tüzüğü 23.09.2029'da uygulanacak.\n- **Serkan (Lojistik):** Konsantre daha az depo yeri ve nakliye ister. Ancak dolum, boş ambalaj ve etiket stoğu yine bizde yer tutar. Belçika'ya konsantre seri göndermek ayrı bir ADR sınıfı kontrolü ister.\n- **Murat (Muhasebe):** Kayıtlardan üretim maliyeti çıkmıyor. Hacim kanıtlanmadan ekipmana sabit para bağlamayalım; küçük partiyle alın ve her partinin maliyetini ayrı kaydedelim.\n- **Elif (İK):** Kendi üretim, kimyasalla çalışacak eğitimli personel ve iş güvenliği düzeni ister. Kimin formül ve kalite sorumlusu olacağı netleşmeden başlamayalım.\n- **Burak (BT):** Her parti için reçete, hammadde lotu, maliyet ve test sonucunu tek kayıtta tutalım. Başta basit bir tablo yeterli.\n- **Selin (Hukuk):** Sözleşmeye gizlilik, formül sahipliği, kalite sorumluluğu, kusurlu parti iadesi ve asgari sipariş maddeleri girmeli. Kendi markamızla satınca seyreltsek de piyasaya arz sorumluluğu bizde olabilir. Antibakteriyel veya dezenfektan iddiası biyosidal mevzuata sokabilir; etikette kullanmayalım.\n- **Hakan (Operasyon):** Mevcut üretim altyapımız yeterliyse seyreltme ve dolumu hemen yapabiliriz. Değilse aynı tedarikçiden hazır dolum (fason) teklifi de alalım. Üç seçeneği yan yana kıyaslayalım: hazır dolum, konsantre, kendi formül.\n\n## Riskler\n- Tek tedarikçiye bağımlılık ve formülün tedarikçide kalması.\n- Yanlış seyreltme veya yetersiz koruyucu: bozulma ve iade.\n- Etiket, GBF ve Ticaret Bakanlığı deterjan bildirimi eksikliği: ürün piyasaya arz edilemeyebilir.\n- KKDİK: Yıllık 1 ton ve üzeri imal veya ithal edilen kanserojen, mutajen, üreme toksik (1A/1B) maddelerde kayıt son tarihi **31.12.2026**. Kaynaklarda eşikler tutarsız; ayrıca 30.09.2026 geçici kayıt tarihi geçmiş görünüyor. İthalat yapılıyorsa hemen teyit edilmeli.\n\n## Doğrulanmamış noktalar\n- Konsantre fiyatı ve asgari sipariş bilgisi bulunamadı; teklif alınmalı.\n- Üretim yeri izinleri (işyeri ruhsatı, ÇED) bu araştırmada doğrulanmadı.\n- Resmî Gazete ve TKSD sayfaları bu oturumun ağ izinleri yüzünden açılamadı (www.resmigazete.gov.tr, tksd.org.tr). Mevzuat bilgileri arama özetlerine dayanıyor. Sayfaların okunması için bu adreslerin oturumun ağ ayarlarında izinli olması gerekir.",
+    "sources": [
+     {
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/405/oj/eng",
+      "title": "AB Tüzüğü 2026/405 (deterjanlar)"
+     },
+     {
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/542/oj",
+      "title": "AB Tüzüğü 2017/542 (zehir merkezi bildirimi)"
+     },
+     {
+      "url": "https://poisoncentres.echa.europa.eu/documents/1789887/1803644/ufi_what_it_means_en.pdf",
+      "title": "ECHA: UFI"
+     },
+     {
+      "url": "https://tksd.org.tr/tr-TR/haber-detay/kkdik-yonetmeliginde-degisiklik-",
+      "title": "TKSD: KKDİK değişikliği (arama özeti)"
+     },
+     {
+      "url": "https://turga.com.tr/blog-detail/kkdik-te-yeni-donem-bireysel-gecici-kayit-ve-30-eylul-2026-sureci",
+      "title": "KKDİK geçici kayıt süreci"
+     },
+     {
+      "url": "https://www.resmigazete.gov.tr/eskiler/2022/01/20220111-7.htm",
+      "title": "Resmî Gazete, 11.01.2022 (arama özeti)"
+     },
+     {
+      "url": "https://hukukcularevi.com/deterjan-yonetmeligi-etiket-icerik-veri-belgesi-biyobozunurluk-sea-kapsul-toplatma-idari-para-cezasi-7223-11-16-20-2026/",
+      "title": "Deterjan Yönetmeliği özeti (ikincil kaynak)"
+     }
+    ]
+   },
+   "actions": [
+    {
+     "type": "task",
+     "title": "KKDİK durumunu teyit et: ithal edilen madde/konsantre var mı, tonaj ve CMR kontrolü (Selin + Deniz)",
+     "due": "2026-12-30",
+     "company": "Enacore",
+     "priority": "yüksek",
+     "owner": "hukuk"
+    },
+    {
+     "type": "task",
+     "title": "İlk 3–5 Enacore ürününü ve tahmini aylık litre ihtiyacını belirle",
+     "due": "2027-01-08",
+     "company": "Enacore",
+     "priority": "yüksek",
+     "owner": "satis"
+    },
+    {
+     "type": "task",
+     "title": "En az 3 tedarikçiden konsantre ve hazır dolum teklifi iste (fiyat, asgari sipariş, termin, GBF, analiz sertifikası)",
+     "due": "2027-01-08",
+     "company": "Enacore",
+     "priority": "yüksek",
+     "owner": "operasyon"
+    },
+    {
+     "type": "task",
+     "title": "Mevcut ekipman, dolum kapasitesi ve işyeri izinlerini kontrol et",
+     "due": "2027-01-15",
+     "company": "Enacore",
+     "priority": "normal",
+     "owner": "operasyon"
+    },
+    {
+     "type": "task",
+     "title": "Deterjan bildirimi, SEA etiketi, GBF ve Belçika için UFI/PCN yükümlülük listesini çıkar",
+     "due": "2027-01-15",
+     "company": "Enacore",
+     "priority": "normal",
+     "owner": "hukuk"
+    },
+    {
+     "type": "task",
+     "title": "Fason tedarik sözleşmesi taslağı (gizlilik, formül sahipliği, kalite, iade)",
+     "due": "2027-01-22",
+     "company": "Enacore",
+     "priority": "normal",
+     "owner": "hukuk"
+    },
+    {
+     "type": "task",
+     "title": "Numunelerde seyreltme, koruyucu, pH ve stabilite testleri (ilk sonuç)",
+     "due": "2027-01-29",
+     "company": "Enacore",
+     "priority": "normal",
+     "owner": "arge"
+    },
+    {
+     "type": "task",
+     "title": "Üç senaryonun şişe başı maliyet ve geri ödeme tablosunu hazırla",
+     "due": "2027-01-29",
+     "company": "Enacore",
+     "priority": "yüksek",
+     "owner": "muhasebe"
+    },
+    {
+     "type": "task",
+     "title": "Enacore üretim modeli karar toplantısı",
+     "due": "2027-02-05",
+     "company": "Enacore",
+     "priority": "normal",
+     "owner": "asistan"
+    }
+   ],
+   "ideas": []
+  }
+ ]
+}
