@@ -1,4 +1,4 @@
-// Carena Yönetim · telefon bildirimleri. GitHub Actions 30 dakikada bir çalıştırır.
+// Carena Yönetim · telefon bildirimleri. GitHub Actions çalıştırır (her çalışma ~14 dk boyunca 45 sn'de bir kontrol eder).
 import admin from 'firebase-admin';
 const sa=JSON.parse(process.env.FIREBASE_SA||'{}'),UID=(process.env.FIREBASE_UID||'').trim();
 if(!sa.project_id||!UID){console.error('FIREBASE_SA veya FIREBASE_UID eksik');process.exit(1)}
@@ -14,6 +14,7 @@ const tokens=Object.entries(tokS.val()||{}).map(([k,v])=>({k,t:v&&v.token})).fil
 if(!tokens.length){console.log('Kayıtlı cihaz yok');process.exit(0)}
 const sent=sentS.val()||{},out=[];
 const add=(key,title,body,link='v2.html#ofis')=>{key=key.replace(/[.#$\[\]\/]/g,'_');if(!sent[key])out.push({key,title,body,link})};
+if(process.env.TEST==='1')add('test-'+Date.now(),'✅ Test bildirimi','Bildirim sistemi çalışıyor.','v2.html');
 // 1) Sabah özeti (08:00 sonrası ilk çalışmada, günde bir)
 const gv=arr(gS.val()).filter(g=>!g.done),od=gv.filter(g=>g.dueDate&&g.dueDate<T),td=gv.filter(g=>g.dueDate===T);
 if(H>=8&&(od.length||td.length))add('ozet-'+T,'Defne · Günün işleri',[td.length?`Bugün ${td.length} görev`:'',od.length?`${od.length} geciken görev`:''].filter(Boolean).join(' · ')+(td[0]?` — ${td[0].baslik}`:''),'v2.html#gorevler');
