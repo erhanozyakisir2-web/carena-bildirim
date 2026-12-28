@@ -1,0 +1,28 @@
+name: Bildirim gönder
+on:
+  schedule:
+    - cron: '*/10 4-19 * * *'   # 10 dakikada bir başlar, her çalışma ~14 dk içinde 45 sn aralıkla kontrol eder (Türkiye 07:00-22:59)
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Test bildirimi gönder (1 yazın)'
+        required: false
+        default: ''
+concurrency:
+  group: bildirim
+  cancel-in-progress: false
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 17
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install firebase-admin@12 --no-audit --no-fund --silent
+      - run: node notify.js
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          TEST: ${{ github.event.inputs.test }}
+          LOOP_MIN: '14'
