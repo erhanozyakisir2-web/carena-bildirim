@@ -1,20 +1,38 @@
 name: Carena bildirimleri
 on:
   schedule:
-    - cron: '*/30 4-19 * * *'   # İstanbul saatiyle 07:00–22:30 arası, 30 dakikada bir
-  workflow_dispatch: {}
+    - cron: '*/10 4-19 * * *'   # 10 dakikada bir başlar; her çalışma ~14 dk içinde 45 sn aralıkla kontrol eder (İstanbul 07:00-22:59)
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Test bildirimi gönder (1 yazın)'
+        required: false
+        default: ''
 concurrency: {group: bildirim, cancel-in-progress: false}
 jobs:
   gonder:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 17
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 20}
       - run: npm install --no-audit --no-fund
-      - run: node bildirim.mjs
+      - name: Bildirimleri kontrol et
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
           FIREBASE_UID: ${{ secrets.FIREBASE_UID }}
           TZ: Europe/Istanbul
+          TEST: ${{ github.event.inputs.test }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            node bildirim.mjs
+          else
+            END=$((SECONDS+800))
+            while true; do
+              node bildirim.mjs || true
+              [ $((SECONDS+70)) -ge $END ] && break
+              sleep 45
+            done
+          fi
