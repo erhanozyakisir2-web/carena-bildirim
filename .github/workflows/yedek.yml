@@ -1,0 +1,40 @@
+name: Haftalık yedek
+on:
+  schedule:
+    - cron: '17 0 * * 1'    # her Pazartesi 03:17 (İstanbul)
+  workflow_dispatch:
+concurrency: {group: yedek, cancel-in-progress: false}
+jobs:
+  yedekle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: npm install --no-audit --no-fund
+      - name: Verileri oku
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID }}
+        run: node backup.mjs
+      - name: Sıkıştır ve şifrele
+        env:
+          BACKUP_PASS: ${{ secrets.BACKUP_PASS }}
+        run: |
+          if [ -z "$BACKUP_PASS" ]; then echo "BACKUP_PASS secret eksik; yedek şifrelenemedi, durduruldu."; rm -f backup.json; exit 1; fi
+          D=$(TZ=Europe/Istanbul date +%Y-%m-%d)
+          gzip -9 backup.json
+          openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:BACKUP_PASS -in backup.json.gz -out "carena-yedek-$D.json.gz.enc"
+          rm -f backup.json.gz
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with:
+          name: carena-yedek
+          path: carena-yedek-*.json.gz.enc
+          retention-days: 90
+      - name: Telefona haber ver
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          FIREBASE_UID: ${{ secrets.FIREBASE_UID }}
+        run: node backup.mjs notify
