@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "my98x6c9uhjxs",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Erhan Bey, 37 firmayı tek bir B2B başvuru görevinde topladım; takip listesi de raporda.\n\n- Akkaya için ayrıca açık başvuru görevi, Onper için cari açılışı görüşmesi var; mükerrer arama olmasın.\n- \"SNP Otomotiv\" ile XML tedarikçimiz SNC Otomotiv aynı firma mı? Listeye yazdığınız gibi aldım.\n\nSon tarih vermediniz, boş bıraktım. Diğer B2B işleri gibi 04.01 olsun mu?"
+    }
+   ],
+   "report": {
+    "title": "B2B başvuru listesi (37 firma)",
+    "body": "## B2B başvurusu yapılacak firmalar\n\n- **1.** Rotaş Oto\n- **2.** Üçel Otomotiv\n- **3.** Otokoç\n- **4.** Birlik Yedek Parça\n- **5.** Oto Başar\n- **6.** Myz Oto\n- **7.** Pan Otomotiv\n- **8.** Otosun\n- **9.** Osan\n- **10.** SNP Otomotiv\n- **11.** EBA Yedek Parça\n- **12.** Otoringo\n- **13.** Ak-Say\n- **14.** Vahdet Tiryakioğlu\n- **15.** Serkar Oto\n- **16.** ATY Otomotiv\n- **17.** Giz Auto\n- **18.** Arsan Motorlu Araçlar\n- **19.** Gençkaya\n- **20.** Hıdırusta\n- **21.** Obis\n- **22.** Oto Bilya\n- **23.** Oto Rulman\n- **24.** Mesay\n- **25.** Genel Oto\n- **26.** Dönmez\n- **27.** Simkan\n- **28.** Bayerler\n- **29.** Canlı Otomotiv\n- **30.** Öznur Oto\n- **31.** Ardıç Otomotiv\n- **32.** Metin Dörtkol\n- **33.** Akkaya\n- **34.** Onper\n- **35.** Özçete\n- **36.** Ak Bilya Rulman\n- **37.** Akünler\n\n## Notlar\n\n- **Akkaya:** AÇIK GÖREVLER'de ayrıca başvuru görevi var (04.01.2027).\n- **Onper:** Ayrıca cari açılışı görüşmesi var (Bilal tatilden dönecek).\n- **SNP Otomotiv:** XML tedarikçisi SNC Otomotiv ile aynı olup olmadığı teyit edilmeli.\n- Son tarih henüz belirlenmedi.",
+    "sources": []
+   },
+   "actions": [
+    {
+     "type": "task",
+     "title": "B2B başvurusu yap (37 firma): Rotaş Oto, Üçel Otomotiv, Otokoç, Birlik Yedek Parça, Oto Başar, Myz Oto, Pan Otomotiv, Otosun, Osan, SNP Otomotiv, EBA Yedek Parça, Otoringo, Ak-Say, Vahdet Tiryakioğlu, Serkar Oto, ATY Otomotiv, Giz Auto, Arsan Motorlu Araçlar, Gençkaya, Hıdırusta, Obis, Oto Bilya, Oto Rulman, Mesay, Genel Oto, Dönmez, Simkan, Bayerler, Canlı Otomotiv, Öznur Oto, Ardıç Otomotiv, Metin Dörtkol, Akkaya, Onper, Özçete, Ak Bilya Rulman, Akünler",
+     "due": "",
+     "company": "Carenaparts",
+     "priority": "yüksek",
+     "owner": "satis"
+    }
+   ],
+   "ideas": []
+  }
+ ]
+}
