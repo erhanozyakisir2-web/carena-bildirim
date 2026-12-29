@@ -9,7 +9,7 @@ const T=ymd(now),TM=ymd(new Date(now.getTime()+864e5)),HM=pad(now.getHours())+':
 const arr=v=>Array.isArray(v)?v.filter(Boolean):(v?Object.values(v).filter(Boolean):[]);
 const TL=n=>new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY',maximumFractionDigits:0}).format(+n||0);
 const fd=s=>s?s.slice(8,10)+'.'+s.slice(5,7):'';
-const [tokS,sentS,gS,txS,bS,fS,tmS,qS]=await Promise.all(['push/tokens','push/sent','gorevler','tx','borc/debts','ofis/flags','ofis/team','teklif/quotes'].map(p=>U.child(p).get()));
+const [tokS,sentS,gS,txS,bS,fS,tmS,qS,enS]=await Promise.all(['push/tokens','push/sent','gorevler','tx','borc/debts','ofis/flags','ofis/team','teklif/quotes','ofis/enmaliyet'].map(p=>U.child(p).get()));
 const tokens=Object.entries(tokS.val()||{}).map(([k,v])=>({k,t:v&&v.token})).filter(x=>x.t);
 if(!tokens.length){console.log('Kayıtlı cihaz yok');process.exit(0)}
 const sent=sentS.val()||{},out=[];
@@ -39,6 +39,13 @@ try{const no=(await U.child('ofis/config/company/names').get()).val()||{};for(co
 for(const [id,m] of Object.entries(tmS.val()||{}))if(m&&m.from&&m.from!=='erhan'&&(m.at||0)>Date.now()-2*36e5&&!(m.actions||[]).some(a=>a&&a.warn&&/Sırada/.test(a.label||'')))add('tm-'+id,(NAMES[m.from]||'Ekip')+' cevap verdi',String(m.text||'').replace(/\*\*/g,'').slice(0,140));
 // 8) Süresi dolmak üzere olan bekleyen teklifler (geçerlilik bugün)
 for(const q of arr(qS.val()))if((!q.status||q.status==='pending')&&q.valid===T)add('tq-'+q.id,'Zeynep · Teklif süresi bugün doluyor',`${q.name||'Müşteri'} ${q.no?'· '+q.no:''}`,'v2.html#teklifler');
+
+// 9) Teklif takibi: 3. ve 7. günde yanıt gelmemiş bekleyen teklifler (eski teklifler için toplu bildirim gitmez)
+for(const q of arr(qS.val())){if(q.status&&q.status!=='pending')continue;const t0=+q.ts||Date.parse((q.date||'')+'T00:00:00');if(!t0)continue;const ag=Math.floor((now.getTime()-t0)/864e5);
+  if(H>=9&&ag>=3&&ag<5)add('tk3-'+q.id,'Zeynep · Teklif takibi',`${q.name||'Müşteri'} ${q.no?'· '+q.no:''} — ${ag} gündür yanıt yok, arayın`,'v2.html#teklifler');
+  if(H>=9&&ag>=7&&ag<9)add('tk7-'+q.id,'Zeynep · Teklif hâlâ bekliyor',`${q.name||'Müşteri'} ${q.no?'· '+q.no:''} — ${ag} gündür bekliyor`,'v2.html#teklifler')}
+// 10) Kritik stok (Maliyet Listesi'nde "Kritik stok" girilen ürünler); ürün başına günde en fazla bir kez
+for(const [eid,x] of Object.entries(enS.val()||{})){if(!x)continue;const mn=+x.min||0;if(H>=9&&mn>0&&(+x.adet||0)<=mn)add('ks-'+eid+'-'+T,'Hakan · Kritik stok',`${x.ad}: ${+x.adet||0} adet kaldı (kritik ${mn})`,'v2.html#ofis')}
 
 const list=out.slice(0,8);let bad=new Set(),okN=0;
 for(const n of list){
