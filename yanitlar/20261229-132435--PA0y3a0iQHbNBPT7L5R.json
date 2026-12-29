@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-PA0y3a0iQHbNBPT7L5R",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. En acil konu KKDİK: kapsamda maddemiz varsa uzatma talebinin son günü perşembe. Kasım KDV/muhtasar teyidi de dünden açık görünüyor; bugün mali müşavirden alınmalı."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 29.12.2026",
+    "body": "## Bugün mutlaka\n- **KKDİK (Selin + Deniz):** Süresi 31.12.2026 olan ve geçici kaydı yapılmış maddeler için KKS'de 2028'e uzatma talebi en geç perşembe (31.12) verilmeli. Kapsam: yılda 1000 ton ve üzeri; 100 ton ve üzeri sucul akut/kronik 1; 1 ton ve üzeri CMR 1A/1B. Talep verilmezse süre 31.12'de kalır. Bilgi ikincil kaynaklardan; KKS'den teyit edilmeli.\n- **Pazaryeri ilk ürün grubu (Ece):** komisyon ve kargo hesabıyla; yarınki yüklemenin ön koşulu.\n- **Kargo kesim saatleri ve bayi bildirimi (Serkan).**\n- **Araç alış/satış kayıtlarının açıklaması (Murat).** Defter tasdik ödemelerinin mükerrer olmadığını dün teyit ettiniz; görevde yalnızca bu kısım kaldı.\n\n## Geciken\n- **Kasım KDV ve muhtasar teyidi (Murat), son tarih dün (28.12).** Ödenmediyse gecikme zammı ve ceza riski var.\n\n## Bu hafta (1 Ocak cuma tatil)\n- **30.12 çarşamba:** KKDİK ithalat/tonaj/CMR teyidi (Selin + Deniz), Sadıkoğlu teklifleri (Zeynep), pazaryeri yüklemesi (sorumlu yok; önerim Ece).\n- **31.12 perşembe:** hammadde ve ambalaj sayımı (Hakan).\n- **02.01 cumartesi:** Carena Group ve Carenaparts web sitesi (sorumlu yok; önerim Burak).\n- **04.01 pazartesi:** 13 görev birden. B2B başvuruları (Defne) ile ayrı Durlas ve Akkaya görevleri aynı işi tekrarlıyor.\n\n## Vadeler\n- 7 gün içinde ödenecek gider veya beklenen tahsilat, 14 gün içinde borç vadesi kayıtlı değil.\n\n## Bekleyen teklifler\n- Harun Ayyıldız: 8.800 TL, 12.01.2027'ye kadar geçerli.\n- Ertuğrul Sadıkoğlu: 6.180 TL, **15.12'de süresi doldu**.\n- Ertuğrul Sadıkoğlu: 17.000 TL, **25.11'de süresi doldu**.\n\n## Önerdiğim 3 öncelik\n1. KKDİK kararını bugün netleştirmek; kapsamdaysak başvuruyu yarın vermek.\n2. KDV/muhtasar teyidini mali müşavirden almak.\n3. Pazaryeri ilk grubunu seçip yarın yayına almak.\n\n## Risk\n- KKDİK kapsamında olup geçici kaydı hiç yapılmamış madde varsa uzatma bunu çözmez (üye kayıtçılar için bildirilen son tarih 30.09.2026'ydı); hukuki değerlendirme gerekir.",
+    "sources": [
+     {
+      "url": "https://scrap.com.tr/en/legislation/regulation-on-registration-evaluation-authorisation-and-restriction-of-chemicals-kkdik/",
+      "title": "KKDİK yönetmeliği ve Aralık 2026 duyuru özeti"
+     },
+     {
+      "url": "https://sololabs.com.tr/lexa/en/kkdik-registration-guide.html",
+      "title": "KKDİK kayıt süreleri rehberi"
+     },
+     {
+      "url": "https://www.cirs-group.com/en/chemicals/turkey-officially-announced-to-extend-the-kkdik-registration-deadlines",
+      "title": "CIRS: KKDİK kayıt süreleri (arama özeti)"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PA0y3a0iQHbNBPT7L5S",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, yeni mükerrer yok; ancak araçla ilgili üç kaydın açıklaması netleşmeli ve Kasım KDV/muhtasar teyidi dünden açık."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 29.12.2026",
+    "body": "## Sonuç\nYeni mükerrer şüphesi yok. Açıklanması gereken kayıtlar ve bir gecikmiş vergi teyidi var.\n\n## Mükerrer kontrolü\n- 23.12 ve 28.12 tarihli **17.000 TL defter tasdik** giderleri: ayrı ödemeler olduğunu teyit ettiniz, kapandı.\n\n## Açıklaması veya sınıfı netleşmeli\n- **25.12 Peugeot 407, 200.000 TL (alış):** not boş. Kimin adına; demirbaş mı, satılacak mal mı?\n- **25.12 Sigorta & İMM, 2.300 TL (alış):** not boş; hangi araca ait?\n- **25.12 gelir 9.750 TL:** açıklama yalnızca \"Araç satışı için gönderildi\". Emanet veya masraf avansıysa satış geliri sayılmamalı.\n- **Tekliften otomatik gelirler** (22.12: 15.250 TL, 28.12: 3.300 TL): paranın geldiği kontrol edilmeli; ayrıca tahsilat girilirse çift sayılmamasına bakılmalı.\n\n## Olağandışı tutar\n- 200.000 TL araç alışı.\n- 22.12'de üç cari tahsilat toplam **712.174,43 TL** (notlarda talimatınız veya havale belirtilmiş). Banka ekstresiyle eşleştirilmesini öneririm.\n\n## Ödemeler ve nakit\n- 7 gün içinde ödeme, 14 gün içinde borç vadesi kayıtlı değil.\n- Aralık: gelir 905.779 TL, gider 169.194 TL, tahsilat 722.556 TL.\n- Gider toplamı araç alışını içermiyor görünüyor; gelir-gider farkı nakit durumu olarak okunmamalı. Banka/kasa bakiyesi elimde yok.\n\n## Uyarı\n- **Kasım KDV ve muhtasar** teyit görevi dünden (28.12) açık. Mali müşavirden bugün tahakkuk ve ödeme dekontu istenmeli."
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
