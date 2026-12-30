@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-PA5xRXbv8TgtjJ6qUsn",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. Geciken veya bugün vadeli görev yok, ama 17.000 TL defter tasdik gideri iki kez görünüyor; yıl kapanmadan bakılmalı. Yarın tatil öncesi son iş günü: web sitesi, Japon Oto cevabı ve B2B başvuruları öne alınmalı."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 30.12.2026",
+    "body": "## Özet\nBugün vadesi gelen ve geciken görev **yok**. Ancak yarın (31.12, Perşembe) tatil öncesi son iş günü; 01.01 Cuma resmi tatil.\n\n## Bugün yapılması gerekenler\n- **17.000 TL \"Defter Tasdik Ücreti\" iki kez görünüyor** (23.12 Carena Group, 28.12 Özyakışır). Yıl kapanmadan kontrol edin. Sorumlu: Murat, 31.12.\n- **Ali Hakan / Japon Oto web servis:** Görevde \"yarın bilgi ver\" yazıyor ama son tarih 04.01. Söz daha önce verildiyse bugün arayın.\n- **Web sitesi (Carena Group + Carenaparts):** Son tarih 02.01 Cumartesi. Kapsamı en geç 31.12'de netleştirin.\n\n## Geciken işler\nYok.\n\n## Ödeme, tahsilat, borç vadeleri\n- 7 gün içinde ödenecek gider ve beklenen tahsilat: kayıtlarda yok.\n- 14 gün içinde vadesi gelen borç: yok.\n- **Oto İsmail Kasım ayı %4 hakedişi:** 04.01. Tutar görevde yazmıyor, mutabakat istenmeli (Murat).\n\n## Bekleyen teklif\n- Harun Ayyıldız · 8.800 TL · geçerlilik 12.01.2027. 04.01 haftasında takip edin (Zeynep).\n\n## Yaklaşan görevler\n- **04.01:** Durlas ve Akkaya B2B başvuruları, Martaş ve Başarı Otomotiv görüşmeleri, Bbs Vof (Belçika), Onper/Bilal cari açılışı, Kulaç Oto, kurumsal Enacore mailleri, B2B içerik listesi, kartvizitler.\n- **05.01:** 37 firmaya B2B başvurusu (Zeynep).\n\n## Önerdiğim 3 öncelik\n1. Yıl sonu kayıt temizliği: çift görünen 17.000 TL ve açıklamasız araç alış kayıtları.\n2. B2B başvurularını başlatmak: 37 firma 2 iş gününe sıkışmasın (04–05.01), bir kısmı yarın yapılsın (Zeynep).\n3. Web sitesi kapsamını ve Japon Oto cevabını netleştirmek.\n\n## Riskler\n- **Mükerrer görev:** \"B2B başvuruları yap (Durlas, Akkaya)\" ile ayrı \"Durlas\" ve \"Akkaya\" görevleri aynı iş. Fazlasını uygulamadan silebilirsiniz.\n- **Sorumlusuz görevler:** Listedeki görevlerin çoğunda sorumlu yazmıyor; bu haliyle takipten düşebilir.\n- **Yığılma:** İşlerin büyük kısmı 04.01 Pazartesi gününe bağlı.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PA5xRXbv8TgtjJ6qUso",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, 17.000 TL defter tasdik gideri 23.12 ve 28.12’de iki kez görünüyor; dekontla kontrol edilmeli, ayrıca araç kayıtlarının açıklamaları eksik."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 30.12.2026",
+    "body": "## Sonuç\n**Temiz değil.** Bir olası mükerrer kayıt ve birkaç eksik açıklama var. Kayıt eklemedim, değiştirmedim.\n\n## Kontrol edilmesi gerekenler\n- **Olası mükerrer · 17.000 TL gider, Defter Tasdik Ücreti:** 23.12 (Carena Group, \"Serhat Yaman'a gönderildi\") ve 28.12 (Özyakışır, \"Şirket Hesabından ödendi\"). Banka dekontunda tek çıkış varsa biri silinmeli (uygulamadan elle). İki ayrı ödeme ise açıklamaya nedeni yazılmalı.\n- **Olağandışı tutar · 25.12 alış 200.000 TL, Peugeot 407:** Açıklama yok. Hangi şirkete ait olduğu, satıcı, belge ve ödeme şekli eklenmeli.\n- **25.12 alış 2.300 TL, Sigorta ve İMM:** Açıklama yok; hangi araca ait olduğu yazılmalı.\n- **25.12 gelir 9.750 TL, \"ARAÇ SATIŞI İÇİN GÖNDERİLDİ\":** Bunun satış geliri mi, avans ya da masraf için gönderilen emanet para mı olduğu belli değil. Gelir değilse kategori düzeltilmeli.\n- **28.12 gelir 3.300 TL, teklif ENA-2026-0028:** Tekliften otomatik oluşmuş. Tahsil edildiyse tahsilat kaydı, fatura gerekiyorsa e-fatura kontrol edilmeli.\n\n## Nakit görünümü (2026-12)\n- Gelir 905.779 TL, gider 169.194 TL, tahsilat 722.556 TL.\n- Gelir eksi gider: 736.585 TL. Bu **kasa bakiyesi değildir**.\n- Gider toplamı 200.000 TL'lik araç alışını içermiyor görünüyor (toplamdan büyük). Nakit hesabında alışlar ayrıca düşülmeli.\n\n## Yaklaşan ödemeler\n- 7 günlük gider ve 14 günlük borç vadesi kayıtlarda yok. Kira, maaş, SGK ve vergi gibi dönemsel kalemlerin sisteme girildiğini teyit edin.\n\n## Öneri\n31.12'de yıl kapanmadan 17.000 TL kaydını dekontla eşleştirelim ve açıklamaları tamamlayalım.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PA5xRXbv8TgtjJ6qUsp",
+   "dept": "arge",
+   "replies": [
+    {
+     "dept": "arge",
+     "text": "Erhan Bey, panoya üç yeni fikir astım: Enacore’da bidon dolum döngüsü, Carenaparts’ta bulunamayan parça verisi, OtoBakımEvi’de detaycı ortak kodu. Üçü de küçük bir pilotla denenebilir."
+    }
+   ],
+   "report": null,
+   "actions": [],
+   "ideas": [
+    {
+     "title": "Bidon iade ve yeniden dolum döngüsü",
+     "summary": "Yakın bölgedeki oto yıkamacı ve detaycılara depozitolu büyük bidon verilir, boşları sevkiyatta toplanıp aynı ürünle yeniden doldurulur. Amaç ambalaj maliyetini düşürmek ve tekrar siparişi bağlamak. Tasarruf henüz hesaplanmadı; temizlik, etiket ve mevzuat şartları Selin ile kontrol edilmeli.",
+     "company": "Enacore",
+     "impact": "Orta",
+     "firstStep": "Ambalaj, temizlik ve dönüş nakliyesi maliyetini tek ürün için çıkarıp 3 müşteriyle pilot planlamak."
+    },
+    {
+     "title": "Bulunamayan parça takibi",
+     "summary": "b2b.carenaparts.com üzerinde sonuç vermeyen OEM ve ürün aramaları kaydedilir, haftalık listelenir. En çok arananlar XML tedarikçilerinden sorulur, gelince arayan bayiye haber verilir.",
+     "company": "Carenaparts",
+     "impact": "Yüksek",
+     "firstStep": "Agusta Yazılım’a sonuçsuz arama kaydının alınıp alınamadığını sormak (Burak)."
+    },
+    {
+     "title": "Detaycı ortak koduyla açılış",
+     "summary": "Açılışta seçilmiş detaycı ve yıkamacılara kişisel indirim kodu verilir; kodla gelen satıştan komisyon alırlar. Ürünü uygulayan kişi satış kanalı olur, ödeme yalnızca satış olunca yapılır.",
+     "company": "OtoBakımEvi",
+     "impact": "Orta",
+     "firstStep": "Komisyon dahil ürün marjını hesaplayıp 5 aday detaycı listelemek."
+    }
+   ]
+  }
+ ]
+}
