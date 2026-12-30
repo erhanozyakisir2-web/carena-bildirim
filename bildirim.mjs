@@ -9,7 +9,7 @@ const T=ymd(now),TM=ymd(new Date(now.getTime()+864e5)),HM=pad(now.getHours())+':
 const arr=v=>Array.isArray(v)?v.filter(Boolean):(v?Object.values(v).filter(Boolean):[]);
 const TL=n=>new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY',maximumFractionDigits:0}).format(+n||0);
 const fd=s=>s?s.slice(8,10)+'.'+s.slice(5,7):'';
-const [tokS,sentS,gS,txS,bS,fS,tmS,qS,enS]=await Promise.all(['push/tokens','push/sent','gorevler','tx','borc/debts','ofis/flags','ofis/team','teklif/quotes','ofis/enmaliyet'].map(p=>U.child(p).get()));
+const [tokS,sentS,gS,txS,bS,fS,tmS,qS,enS,evS,crS]=await Promise.all(['push/tokens','push/sent','gorevler','tx','borc/debts','ofis/flags','ofis/team','teklif/quotes','ofis/enmaliyet','evrak','crm/meta'].map(p=>U.child(p).get()));
 const tokens=Object.entries(tokS.val()||{}).map(([k,v])=>({k,t:v&&v.token})).filter(x=>x.t);
 if(!tokens.length){console.log('Kayıtlı cihaz yok');process.exit(0)}
 const sent=sentS.val()||{},out=[];
@@ -46,6 +46,19 @@ for(const q of arr(qS.val())){if(q.status&&q.status!=='pending')continue;const t
   if(H>=9&&ag>=7&&ag<9)add('tk7-'+q.id,'Zeynep · Teklif hâlâ bekliyor',`${q.name||'Müşteri'} ${q.no?'· '+q.no:''} — ${ag} gündür bekliyor`,'v2.html#teklifler')}
 // 10) Kritik stok (Maliyet Listesi'nde "Kritik stok" girilen ürünler); ürün başına günde en fazla bir kez
 for(const [eid,x] of Object.entries(enS.val()||{})){if(!x)continue;const mn=+x.min||0;if(H>=9&&mn>0&&(+x.adet||0)<=mn)add('ks-'+eid+'-'+T,'Hakan · Kritik stok',`${x.ad}: ${+x.adet||0} adet kaldı (kritik ${mn})`,'v2.html#ofis')}
+
+// 11) Evrak süreleri: uyarı gününde, 7 gün kala, 1 gün kala ve süre dolduğu gün
+for(const [eid,x] of Object.entries(evS.val()||{})){if(!x||!x.bitis||H<9)continue;const l=Math.round((Date.parse(x.bitis+'T00:00:00')-Date.parse(T+'T00:00:00'))/864e5),w=+x.uyari||30;
+  const m=l===0?'bugün doluyor':l<0?null:`${l} gün kaldı`;if(!m)continue;
+  if(l===w||l===7||l===1||l===0)add('ev-'+eid+'-'+l,'Evrak · Süre uyarısı',`${x.baslik} (${x.sirket||''}) — ${m}`,'v2.html#evrak')}
+
+// 12) Müşteri takibi: takip tarihi gelen müşteriler (bugün/gecikmiş; gecikmişler için gün başına bir kez)
+for(const [ck,x] of Object.entries(crS.val()||{})){if(!x||!x.takip||x.takip>T||H<9)continue;add('crm-'+ck+'-'+T,'Müşteri takibi',`${x.name||ck} — takip günü ${x.takip===T?'bugün':fd(x.takip)}`,'v2.html#musteri')}
+
+// 13) Haftalık yönetim özeti: Pazartesi 08:00 sonrası ilk çalışmada
+if(now.getDay()===1&&H>=8){const ago=n=>ymd(new Date(now.getTime()-n*864e5)),w0=ago(7),txA=arr(txS.val()),sm=ty=>txA.filter(t=>t.type===ty&&t.date>w0&&t.date<=T).reduce((q,t)=>q+(+t.amount||0),0),
+  pq=arr(qS.val()).filter(q=>!q.status||q.status==='pending').length,kr=Object.values(enS.val()||{}).filter(x=>x&&+x.min>0&&(+x.adet||0)<=+x.min).length;
+  add('hafta-'+T,'📊 Haftalık özet',`Gelir ${TL(sm('gelir'))} · Gider ${TL(sm('gider'))} · ${od.length} geciken görev · ${pq} bekleyen teklif${kr?' · '+kr+' kritik stok':''}`,'v2.html#ozet')}
 
 const list=out.slice(0,8);let bad=new Set(),okN=0;
 for(const n of list){
