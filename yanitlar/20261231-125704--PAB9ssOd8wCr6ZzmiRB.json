@@ -1,0 +1,106 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-PAB9ssOd8wCr6ZzmiRB",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey. Geciken işiniz ve yakın ödeme/borç vadesi yok, ama Pazartesi 13 görev birden yığılıyor; 37 firmalık B2B başvurusu da Salı günü. Bugün Japon Oto'ya dönüş ve yıl sonu kapanışını öneririm."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 31.12.2026",
+    "body": "## Bugün (31.12, Perşembe) kapatılacaklar\nSistemde bugün vadeli ya da gecikmiş görev yok. Yarın tatil, ardından hafta sonu; sıradaki iş günü **04.01 Pazartesi**. Bugün vakit kalırsa:\n- **Yıl sonu kapanışı:** kasa/banka mutabakatı ve 25–28.12 kayıtlarındaki açıklamalar (Murat'ın raporu).\n- **Ali Hakan / Japon Oto:** web servis için \"yarın bilgi ver\" notu var; bugün kısa bir dönüş yapılmasını öneririm.\n- **Oto İsmail %4 hakediş (Kasım):** tutar ve fatura için ekstre isteyin (vade 04.01).\n\n## Geciken işler\nYok.\n\n## Bu hafta: 15 görev\n- **02.01 (Cumartesi):** Carena Group ve Carenaparts web sitesi (yüksek, sorumlu atanmamış).\n- **04.01 (Pazartesi):** 13 görev. B2B: Durlas, Akkaya (Defne), Martaş, Başarı, Onper/Bilal. Görüşmeler: Kulaç Oto Hakan Bey, Bbs Vof/Belçika, Japon Oto. Diğer: kurumsal firmalara Enacore maili, Oto İsmail hakedişi, B2B içerik listesi, Carenaparts kartvizitleri.\n- **05.01 (Salı):** 37 firmaya B2B başvurusu (yüksek, Zeynep).\n\n## Para ve teklifler\n- 7 gün içinde ödeme veya beklenen tahsilat, 14 gün içinde borç vadesi görünmüyor.\n- Bekleyen teklif: **Harun Ayyıldız, 8.800 TL**, geçerlilik 12.01. Pazartesi ya da salı takip edilmeli.\n- Aralık: gelir 905.779 TL, gider 169.194 TL, tahsilat 722.556 TL.\n\n## Riskler\n- **Pazartesi yığılması:** 13 işin aynı güne denk gelmesi kayma riski yaratıyor.\n- **Mükerrer görev:** Durlas ve Akkaya B2B başvurusu hem birlikte hem ayrı ayrı kayıtlı. Tekini bırakıp diğerlerini uygulamadan kapatmanız yeterli.\n- **Sorumlusuz işler:** görevlerin çoğunda sorumlu yok; web sitesi dahil.\n\n## Önerdiğim 3 öncelik\n1. **B2B başvuruları:** Pazartesi Durlas ve Akkaya, salıya kadar 37 firma. Zeynep ve Defne birlikte.\n2. **Cari ve görüşmeler:** Onper, Martaş, Başarı, Japon Oto. Pazartesi sabah aranmalı.\n3. **Web sitesi:** 02.01 tarihi hafta sonuna denk geliyor. Sorumlu olarak BT'yi atayıp 08.01'e çekmeyi öneririm.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PAB9ssOd8wCr6ZzmiRC",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, mükerrer kayıt görmedim; ancak 200.000 TL'lik Peugeot 407 alışı, 9.750 TL'lik \"araç satışı\" geliri ve 17.000 TL'lik defter tasdik gideri netleştirilmeli."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 31.12.2026",
+    "body": "## Sonuç\nTemiz değil: mükerrer kayıt görmedim, ama **3 kayıt netleştirilmeli**. Kayıt eklemedim.\n\n## Kontrol edilecekler\n- **25.12 · Alış 200.000 TL · Peugeot 407:** haftanın en yüksek tutarı, açıklaması boş. Plaka, satıcı, noter satış belgesi ve ödeme kaynağı girilmeli.\n- **25.12 · Gelir 9.750 TL · \"Araç satışı için gönderildi\":** satış geliri mi, kapora/emanet mi belli değil. Kapora ya da aktarımsa \"Satış\" geliri olarak durmamalı.\n- **28.12 · Gider 17.000 TL · Defter tasdik:** \"Özyakışır\" grubunda, notta şirket hesabından ödendiği yazıyor. Şirket defteriyse şirket giderine alınmalı; şahsi ise ortak carisine yazılmalı.\n\n## Küçük eksikler\n- **25.12 · 2.300 TL sigorta & İMM:** not yok; hangi araca ait olduğu (Peugeot 407 ise) yazılmalı.\n- **28.12 · 3.300 TL (ENA-2026-0028):** tekliften otomatik oluşmuş. Faturası kontrol edilmeli; tahsilatı ayrıca gelir olarak girilmemeli.\n\n## Nakit görünümü\n- Aralık kayıtlarında gelir − gider farkı **736.585 TL**, tahsilat 722.556 TL. Bu kasa bakiyesi değildir; alış kayıtlarının bu gidere dahil olup olmadığını da göremiyorum.\n- Banka/kasa bakiyesi elimde yok.\n- 7 gün içinde ödeme ve 14 gün içinde borç vadesi görünmüyor; beklenen tahsilat da yok.\n\n## Yıl sonu hatırlatmaları (mali müşavirle teyit edin)\n- 31.12 itibarıyla kasa/banka mutabakatı, dövizli bakiyelerin değerlemesi ve stok sayımı.\n- İkincil kaynağa göre 2026 brüt satışı 3 milyon TL ve üzeri olanlar, genel kural olarak 01.07.2027'den itibaren e-Faturaya geçmeli. Yıllık ciroyu kontrol edelim.\n- 2027 yeniden değerleme oranı aktarımlara göre %27,83.",
+    "sources": [
+     {
+      "url": "https://faturaport.com/blog/vergi/2027-yeniden-degerleme-orani-fatura-siniri-ve-limitler",
+      "title": "2027 yeniden değerleme oranı ve limitler"
+     },
+     {
+      "url": "https://www.muhasebenews.com/2027-e-fatura-gecis-zorunlulugu-ve-ciro-haddi/",
+      "title": "2027 e-Fatura geçiş zorunluluğu ve ciro haddi"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PAB9ssOd8wCr6ZzmiRD",
+   "dept": "satis",
+   "replies": [
+    {
+     "dept": "satis",
+     "text": "Erhan Bey, üç fırsat: Enacore kış bayi paketi, 24–27 Mart'ta Automechanika Istanbul ve AB için mikroplastiksiz ürün teklifi. Tehdit: güçlü B2B rakipleri ve AB kuralları. Aralık'a ait güvenilir toptan fiyat verisi bulamadım."
+    }
+   ],
+   "report": {
+    "title": "Pazar ve rakip taraması · 31.12.2026",
+    "body": "## Özet\nEn yakın fırsat bayilere **kış paketi**, en büyük hazırlık **Automechanika Istanbul 2027**. Aralık 2026'ya ait güvenilir bir toptan yedek parça fiyat verisi veya rakip bakım markası Aralık kampanyası bulamadım.\n\n## Gelişmeler\n- **TR perakende:** ŞOK'un 12–15 Aralık kataloğunda cam suyu, antifriz ve köpük püskürtücü/fırça setleri yer aldı.\n- **Almanya bakım:** Koch-Chemie online mağazası 23–30 Kasım'da paketlerde %20–25 indirim yaptı.\n- **Almanya parça:** Wolk endeksine göre online parça fiyatları 2026 3. çeyrekte yıllık %1,9 yüksek. Perakende online veridir, toptan değil.\n- **AB:** Sanayi Hızlandırma Yasası (IAA) henüz yasa değil; Avrupa Parlamentosu 17 Aralık'ta pozisyonunu kabul etti.\n\n## 3 fırsat\n1. **Enacore kış bayi paketi:** ürün gamımızdaki kış ürünlerinden koli bazlı set ve ilk sipariş koşulu. Sorumlu: Zeynep, katalog ile. Tarih: 08.01.\n2. **Automechanika Istanbul, 24–27 Mart 2027 (TÜYAP):** Carenaparts için toptancı/ithalatçı, Enacore için bayi ve fason randevuları. Stant mı ziyaret mi kararı: 15.01.\n3. **AB'ye \"uyumlu formül\" teklifi:** deterjan, cila ve bakım ürünlerinde mikroplastik kısıtı 17.10.2028'de devreye giriyor. Mikroplastiksiz olduğunu belgeleyebildiğimiz ürünleri Belçika deposu üzerinden AB bayilerine ve fason müşterilerine öne çıkaralım. Sorumlu: Ar-Ge ve ihracat. Tarih: 29.01.\n\n## Tehditler\n- **Güçlü B2B rakipleri:** Martaş ve Başbuğ kendi B2B platformlarını sunuyor (Başbuğ 120.000'den fazla ürün bildiriyor; bilginin tarihi yok). b2b.carenaparts.com'da fiyat, stok doğruluğu ve teslim süresiyle ayrışmalıyız.\n- **AB kuralları:** IAA'nın Parlamento metninde Türkiye'de üretilen araçlar menşe kapsamı dışında; parça tarafı tartışmalı ve kaynaklar ayrışıyor. Ayrıca IPBC koruyucusunun sınıflandırması 01.02.2027'de sıkılaşıyor; formüllerde varsa etiketler kontrol edilmeli.\n\n*Mevzuat tarihleri ikincil kaynaklardan; uygulamadan önce AB Resmî Gazetesi'nden teyit edilmeli.*",
+    "sources": [
+     {
+      "url": "https://www.milligazete.com.tr/sok-12-15-aralik-katalogunda-oto-bakim-urunleri-neler-aku-takviye-cihazi-kac-tl-antifriz-ne-kadar-kriko-hangi-fiyattan-satiliyor",
+      "title": "ŞOK 12–15 Aralık oto bakım ürünleri"
+     },
+     {
+      "url": "https://kc-onlineshop.de/black-week",
+      "title": "Koch-Chemie online mağaza Black Week"
+     },
+     {
+      "url": "https://wolk-aftersales.com/en/?lang=en",
+      "title": "Wolk Car Parts Price Index"
+     },
+     {
+      "url": "https://automechanika-istanbul.tr.messefrankfurt.com/istanbul/en/planning-preparation/visitors.html",
+      "title": "Automechanika Istanbul ziyaretçi bilgileri"
+     },
+     {
+      "url": "https://www.dentons.com/en/insights/articles/2026/june/10/information-and-reporting-obligations-under-the-eu-microplastics-regulation",
+      "title": "Dentons: AB mikroplastik yükümlülükleri"
+     },
+     {
+      "url": "https://en.reach24h.com/news/insights/chemical/eu-microplastics-spm-restriction-deadline",
+      "title": "REACH24H: mikroplastik kısıtı tarihleri"
+     },
+     {
+      "url": "https://en.reach24h.com/news/industry-news/chemical/eu-clp-labelling-requirements",
+      "title": "REACH24H: CLP etiketleme"
+     },
+     {
+      "url": "http://www.martas.com.tr/tr-TR",
+      "title": "Martaş Otomotiv"
+     },
+     {
+      "url": "https://www.basbug.com.tr/tr/haber/basbug-oto-yedek-parca-yeni-b2b-platformu-ile-daha-erisilebilir-hale-geldi",
+      "title": "Başbuğ yeni B2B platformu"
+     },
+     {
+      "url": "https://www.turkiyetoday.com/business/eu-lawmakers-clear-way-for-made-in-europe-talks-as-turkiye-remains-excluded-3234731",
+      "title": "Türkiye Today: Made in Europe görüşmeleri"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
