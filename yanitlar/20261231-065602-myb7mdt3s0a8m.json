@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "myb7mdt3s0a8m",
+   "dept": "sosyal",
+   "replies": [
+    {
+     "dept": "sosyal",
+     "text": "Erhan Bey, promptu hazırladım; rapordan kopyalayıp logoyla birlikte ChatGPT'ye yapıştırmanız yeterli. 4:5 gönderi formatında, lacivert-altın, premium otomotiv temalı. Hangi marka olduğunu belirtmediğiniz için genel yazdım; Enacore ve Carenaparts için renk değişiklikleri altında. Bu akşam paylaşacaksanız Türkçe harfleri ve logoyu bir kontrol edin."
+    }
+   ],
+   "report": {
+    "title": "Yeni yıl 2027 görsel promptu (ChatGPT)",
+    "body": "## ChatGPT promptu (logoyu ekleyip aynen yapıştırın)\n\nEkte gönderdiğim logoyu kullanarak 2027 yeni yıl tebriği için profesyonel bir sosyal medya görseli oluştur.\n\nFormat: dikey 4:5 (Instagram gönderisi).\n\nKonsept: Premium otomotiv atmosferi. Gece, ıslak ve parlak bir zeminde duran, markasız, modern bir otomobilin yandan-önden silueti. Boyasında su damlaları ve ayna gibi yansımalar. Arka planda bokeh şehir ışıkları ve zarif, abartısız altın rengi havai fişekler. Farlardan yola uzanan ışık çizgileri yeni yıla ilerleme hissi versin.\n\nRenkler: koyu lacivert ve siyah zemin, altın sarısı vurgular, beyaz metin. Logodaki renklerle uyumlu olsun.\n\nGörseldeki metin (Türkçe karakterler dahil harfi harfine, başka hiçbir yazı ekleme):\nAna başlık: \"Mutlu Yıllar\"\nBüyük rakam: \"2027\"\nAlt metin: \"Yeni yılda sağlık, başarı ve bereket dolu yollar dileriz.\"\n\nYerleşim: logo üst ortada, başlık ve 2027 üst-orta bölümde, otomobil alt yarıda, alt metin en altta. Kenarlarda geniş boşluk bırak.\n\nKurallar: Logoyu değiştirme, yeniden çizme, rengini veya yazısını bozma. Gerçek araç markası, amblem, plaka, insan veya filigran olmasın. Fotogerçekçi, sade, yüksek kaliteli olsun.\n\n## Markaya göre küçük değişiklik\n- **Enacore:** Renk satırını \"siyah zemin, turkuaz ışıltı, beyaz metin\" yapın; havai fişekler de turkuaz olsun.\n- **Carenaparts:** Renk satırını \"lacivert zemin, turuncu vurgular, beyaz metin\" yapın; arka plana zarif dişli detayları ekletin.\n\n## Kontrol\n- Paylaşmadan önce Türkçe harfleri ve logoyu kontrol edin. Bozuk çıkarsa ChatGPT'ye \"logoyu ve yazıları düzelt, tasarımın geri kalanı aynı kalsın\" yazın.",
+    "palette": [
+     "#0B1530",
+     "#D4AF37",
+     "#FFFFFF"
+    ],
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
