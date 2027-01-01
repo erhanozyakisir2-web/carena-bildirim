@@ -1,0 +1,106 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "-PAGQzmnO8WvbYREa2N0",
+   "dept": "asistan",
+   "replies": [
+    {
+     "dept": "asistan",
+     "text": "Günaydın Erhan Bey, mutlu yıllar. Bugün gecikmiş iş yok; ancak yarın web sitesi vadesi, pazartesi ise 13 iş var. Önceliğim Oto İsmail hakedişi ve B2B açılışları, Enacore ürün listesi ve 37 firma başvurusu."
+    }
+   ],
+   "report": {
+    "title": "Sabah brifingi · 01.01.2027",
+    "body": "## Bugün (01.01, cuma – resmi tatil)\n- Vadesi bugün olan ya da geciken görev yok. 7 gün içinde kayıtlı ödeme/tahsilat, 14 gün içinde borç vadesi görünmüyor.\n- Yarın (cumartesi) vadeli: **Carena Group ve Carenaparts web sitesi** (yüksek, sorumlu yok).\n\n## Pazartesi 04.01 – 13 iş birikiyor\n- **B2B açılışları:** Durlas, Akkaya (09:20, Defne), Martaş, Başarı Otomotiv. Durlas/Akkaya hem tek hem ortak görev olarak **mükerrer** görünüyor.\n- **Cari ve gelir:** Oto İsmail %4 Kasım hakedişi, Onper/Bilal cari açılışı.\n- **Görüşme/dönüş:** Ali Hakan (Japon Oto web servis), Bbs Vof (Belçika), Kulaç Oto Hakan Bey, kurumsal firmalara Enacore maili.\n- **Hazırlık:** B2B içerik listesi, Carenaparts kartvizitleri.\n\n## Bu haftanın devamı\n- 05.01: 37 firmaya B2B başvurusu (Zeynep, yüksek).\n- 08.01: İlk 3–5 Enacore ürünü ve litre ihtiyacı (Zeynep); 3 tedarikçiden teklif (Hakan); rakip listesi doğrulama (Zeynep); pazaryeri yüklemeleri.\n\n## Ödeme, tahsilat, teklif\n- Bekleyen teklif: **Harun Ayyıldız, 8.800 TL**, geçerlilik 12.01. Takip: 06.01.\n- Ocak gideri 50.046 TL görünüyor; büyük kısmı ileri tarihli kayıt (Murat'ın notuna bakınız). Bu kalemlerin ödeme günlerini teyit edin.\n\n## Önerdiğim 3 öncelik\n1. **Oto İsmail hakedişi + B2B açılışları** (04.01): doğrudan gelir etkisi.\n2. **Enacore ürün listesi 05.01'e çekilsin** (Zeynep): Hakan'ın teklif talebi buna bağlı, ikisi de 08.01 vadeli.\n3. **37 firma başvurusu** (05.01): pazartesi yarısı, salı kalanı.\n\n## Riskler\n- Pazartesi yığılması: kartvizit, B2B listesi ve kurumsal maili 06.01 sonrasına almanızı öneririm.\n- Birçok görevde sorumlu yok; pazartesi sabahı atanmalı.\n- Web sitesi tarihi tatile denk geliyor; 08.01 daha gerçekçi.",
+    "sources": []
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PAGQzmo6kRzJ9MA9q9-",
+   "dept": "muhasebe",
+   "replies": [
+    {
+     "dept": "muhasebe",
+     "text": "Erhan Bey, net mükerrer görmedim ama 49.821,20 TL'lik gider ileri tarihli girilmiş; kişisel giderler ve 9.750 TL'lik araç kaydı da kontrol istiyor."
+    }
+   ],
+   "report": {
+    "title": "Finans kontrolü · 01.01.2027",
+    "body": "## Sonuç\nTemiz değil: **ileri tarihli gider kayıtları** var. Net mükerrer kayıt görmedim.\n\n## Kontrol edilmesi gerekenler\n- **İleri tarih:** 07.01–21.01 tarihli 12 gider (toplam **49.821,20 TL**) bugünden girilmiş. Ocak giderinin bugüne ait kısmı yalnız 225 TL. Ödenmedilerse \"ödenecek gider\" olarak izlenmeli; şu haliyle 7 günlük ödeme listesi boş görünüyor.\n- **Kişisel giderler:** Evim faturaları ve anne/baba telefonları toplam **5.547,95 TL**. Şirket gideri sayılmamalı; \"Kişisel\" altında ayrılsın.\n- **9.750 TL \"Araç satışı için gönderildi\":** Satış geliri yazılmış. Avans/emanet ise gelir olmamalı; yön ve karşı taraf netleşmeli.\n- **Peugeot 407, 200.000 TL (alış) + 2.300 TL sigorta:** Olağandışı büyüklükte. Fatura/noter belgesi ve kimin adına alındığı teyit edilmeli.\n- **17.000 TL Defter Tasdik:** \"Özyakışır\" grubunda, şirket hesabından ödenmiş. Şirket ve belge teyidi gerekli.\n- **3.300 TL ENA-2026-0028:** Tekliften otomatik gelir oluşmuş; paranın gerçekten geldiğini kontrol edin.\n- **Eksik açıklama:** Ocak kayıtlarının tamamında not boş.\n- **27.000 TL kira ve 15.000 TL avukat:** Makbuz/fatura ve stopaj durumunu mali müşavirle teyit edin.\n\n## Nakit\n- Ocakta gelir ve tahsilat 0; planlı gider 50.046 TL, bunun 42.000 TL'si kira ve avukat.\n- Bekleyen teklif 8.800 TL; tek başına Ocak giderini karşılamaz.\n- Banka/kasa bakiyesi bana gelmediği için nakit yeterliliğini söyleyemem.\n\n## Hatırlatma\n01.01.2027 itibarıyla fatura düzenleme haddi basın/arama sonuçlarına göre **15.000 TL**. Resmî Gazete metninden teyit edilmeli.",
+    "sources": [
+     {
+      "url": "https://birfatura.com/fatura-kesme-siniri-kac-tl/",
+      "title": "Fatura kesme sınırı 2027"
+     },
+     {
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-22.pdf",
+      "title": "VUK Genel Tebliği (Resmî Gazete; metin açılamadı, teyit için)"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  },
+  {
+   "id": "-PAGQzmo6kRzJ9MA9q90",
+   "dept": "hukuk",
+   "replies": [
+    {
+     "dept": "hukuk",
+     "text": "Erhan Bey, 2027 ile ceza tutarları (e-ticaret, KVKK) %27,83 arttı, fatura haddi 15.000 TL oldu ve yeni ithalat rejimi yürürlükte; araç parçaları denetim kapsamında. AB'de yeni CLP etiket kuralları 2028'e ertelendi. Resmî metinlerden teyit gerekiyor."
+    }
+   ],
+   "report": {
+    "title": "Haftalık mevzuat notu · 01.01.2027",
+    "body": "**Not:** Resmî Gazete sitesine bu oturumdan erişilemedi. Aşağıdakiler arama sonuçlarındaki ikincil kaynaklara dayanıyor; işlem yapmadan resmî metinden teyit edilmeli.\n\n## Vergi / e-fatura (31.12.2026 tarihli mükerrer Resmî Gazete)\n- Fatura düzenleme ve doğrudan gider yazılabilen demirbaş haddi **15.000 TL**.\n- Basit usul ve işletme hesabı mükelleflerinde 2027'de 5.000 TL üstü faturalar e-Arşiv; tümü 2028'de.\n- **Etki/yapılacak:** Limited şirket olarak e-Arşiv ertelemesi büyük olasılıkla bizi kapsamıyor. Mali müşavirle e-belge durumumuz teyit edilsin; muhasebede yeni had uygulansın (Murat, 08.01).\n\n## E-ticaret\n- 6563 sayılı Kanun cezaları 2027 için %27,83 artırıldı. ETBİS bildirimi/bilgi vermeme cezası 182.927–914.644 TL aralığında.\n- **Yapılacak:** enacore.com.tr ETBİS kaydı kontrol edilsin; OtoBakımEvi açılmadan kayıt tamamlansın (BT + Hukuk, 15.01).\n\n## KVKK\n- Cezalar 1 Ocak'tan itibaren %27,83 arttı. VERBİS ihlali hesaplanan aralık: 436.934–21.849.012 TL (Kurum'un resmî tablosunu görmedim).\n- Bu hafta yayımlanmış yeni bir Kurul kararı bulamadım.\n- **Yapılacak:** B2B başvuru formu ve web sitelerinde aydınlatma metni, VERBİS yükümlülüğümüzün kontrolü (Selin, 15.01).\n\n## İthalat-gümrük (yürürlük 01.01.2027)\n- 2027 İthalat Rejimi ve İlave Gümrük Vergisi değişiklikleri: 157 üründe yeni veya artan vergi; 26 ürün grubunda gözetim düzenlemesi.\n- Yeni ithalat denetim tebliğleri; kapsamda **araç parçaları** da var.\n- **Yapılacak:** İthal edeceğimiz parça, hammadde ve ambalajın GTİP'leri sipariş öncesi gümrük müşaviriyle kontrol edilsin (İhracat, 08.01). Yoldaki mal varsa geçiş hükmü sorulsun.\n\n## E-ihracat destekleri\n- 2027 faaliyetlerinde yıllık destek, e-ihracat değerinin %50'sini aşamayacak. Destek planlarsak hesaba katılmalı.\n\n## Kimyasal etiketleme\n- Türkiye'de bu hafta yayımlanmış yeni bir SEA/deterjan etiket değişikliği doğrulayamadım.\n- AB (Belçika deposu): CLP'nin yeni etiket biçimi, reklam ve uzaktan satış kuralları (AB) 2025/2439 ile **01.01.2028'e** ertelendi. Mevcut CLP yükümlülükleri sürüyor.\n- **Yapılacak:** AB'ye ilk sevkiyattan önce etiket, GBF ve UFI/zehir merkezi bildirimi tamamlansın (Ar-Ge + Katalog). Dağıtıcılara ilişkin 2027 bildirim yükümlülüğü ayrıca EUR-Lex'ten kontrol edilmeli.",
+    "sources": [
+     {
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5-23.pdf",
+      "title": "VUK Genel Tebliği – e-Arşiv (metin açılamadı, teyit için)"
+     },
+     {
+      "url": "https://birfatura.com/fatura-kesme-siniri-kac-tl/",
+      "title": "Fatura kesme sınırı 2027"
+     },
+     {
+      "url": "https://www.birgun.net/haber/resmi-gazete-de-yayimlandi-elektronik-arsiv-fatura-duzenlemesinde-degisiklik-755109",
+      "title": "e-Arşiv düzenlemesinde değişiklik"
+     },
+     {
+      "url": "https://www.erdem-erdem.av.tr/bilgi-bankasi/e-ticaret-ve-perakende-ticaret-idari-para-cezalari-2027-icin-guncellendi",
+      "title": "E-ticaret idari para cezaları 2027"
+     },
+     {
+      "url": "https://sanayigazetesi.com.tr/sanayi/e-ticaret-2027-cezalari-netlesti-lisans-ihlaline-146-milyon-lira-273396",
+      "title": "E-ticaret 2027 cezaları"
+     },
+     {
+      "url": "https://pekin.com.tr/2026/11/04/2027-yilinda-uygulanacak-kvkk-idari-para-cezalari-yuzde-27-83-oraninda-artiyor/",
+      "title": "2027 KVKK idari para cezaları"
+     },
+     {
+      "url": "https://hibya.com/ticaret-bakanligindan-2027-ithalat-rejimi-ve-ramazan-oncesi-gida-tedbiri-1140649",
+      "title": "2027 İthalat Rejimi"
+     },
+     {
+      "url": "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-ithal-edilecek-bazi-urunlere-iliskin-denetim-tebligleri-yayimlandi/4177269",
+      "title": "2027 ithalat denetim tebliğleri"
+     },
+     {
+      "url": "https://www.aksam.com.tr/ekonomi/bakanlik-acikladi-e-ihracat-destegine-yeni-duzenleme/haber-1718787",
+      "title": "E-ihracat desteğinde yeni düzenleme"
+     },
+     {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/09/24/simplification-council-approves-stop-the-clock-mechanism-on-chemicals-to-provide-legal-certainty-to-businesses/",
+      "title": "AB Konseyi: CLP stop-the-clock"
+     }
+    ]
+   },
+   "actions": [],
+   "ideas": []
+  }
+ ]
+}
