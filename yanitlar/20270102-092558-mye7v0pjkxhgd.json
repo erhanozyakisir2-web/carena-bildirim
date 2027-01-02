@@ -1,0 +1,8 @@
+{"v":1,"items":[{
+  "id":"mye7v0pjkxhgd",
+  "dept":"asistan",
+  "replies":[{"dept":"asistan","text":"Tamam Erhan Bey. Görevi 5 Ocak Salı, saat 10:30 olarak ekledim: Hepsijet ve Aras Kargo anlaşma başvurusu. Listede saatsiz bir kopyası görünürse onu uygulamadan silebilirsiniz. O gün 37 firmalık B2B başvurusunun da son tarihi."}],
+  "report":null,
+  "actions":[{"type":"task","title":"10:30 - Kargo anlaşmaları için başvuru yap (Hepsijet, Aras Kargo)","due":"2027-01-05","company":"Carena Group","priority":"normal","owner":"asistan"}],
+  "ideas":[]
+}]}
